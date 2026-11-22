@@ -1,0 +1,62 @@
+<UserControl x:Class="WPFDevelopers.Demo.DemoPages.TimelineDemo"
+             xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:wd="https://github.com/WPFDevelopersOrg/WPFDevelopers.Avalonia">
+    <ScrollViewer HorizontalScrollBarVisibility="Disabled">
+        <StackPanel Spacing="16">
+            <TextBlock FontSize="18" FontWeight="SemiBold" Text="Timeline" />
+            <wd:GroupBox Header="Vertical / Start">
+                <wd:Timeline Margin="16">
+                    <wd:TimelineItem Content="Create a service site" />
+                    <wd:TimelineItem Content="Solve initial network problems"
+                                     DotBrush="{DynamicResource WD.SuccessBrush}" />
+                    <wd:TimelineItem DotBrush="{DynamicResource WD.DangerBrush}">
+                        <StackPanel>
+                            <TextBlock Text="Technical testing" />
+                            <TextBlock Text="Multiline content keeps the nodes aligned."
+                                       TextWrapping="Wrap"
+                                       Foreground="{DynamicResource WD.RegularTextBrush}" />
+                        </StackPanel>
+                    </wd:TimelineItem>
+                    <wd:TimelineItem Content="Network problems being solved" IsLoading="True" />
+                </wd:Timeline>
+            </wd:GroupBox>
+            <wd:GroupBox Header="Horizontal / Alternate / Labels">
+                <wd:Timeline Margin="16" MinHeight="130" Mode="Alternate" Orientation="Horizontal">
+                    <wd:TimelineItem Content="Create" Label="09:00" />
+                    <wd:TimelineItem Content="Develop" Label="10:00"
+                                     DotBrush="{DynamicResource WD.SuccessBrush}" />
+                    <wd:TimelineItem Content="Test" Label="11:00">
+                        <wd:TimelineItem.Dot>
+                            <wd:PathIconEx Kind="Time" Width="18" Height="18" />
+                        </wd:TimelineItem.Dot>
+                    </wd:TimelineItem>
+                    <wd:TimelineItem Content="Deploy" Label="12:00" IsLoading="True" />
+                </wd:Timeline>
+            </wd:GroupBox>
+            <wd:GroupBox Header="Dynamic items / Mode / Reverse">
+                <StackPanel Margin="16" Spacing="12">
+                    <WrapPanel>
+                        <ComboBox x:Name="OrientationBox" Width="120" Margin="0,0,8,8"
+                                  SelectedIndex="0" SelectionChanged="OnLayoutChanged">
+                            <ComboBoxItem Content="Vertical" />
+                            <ComboBoxItem Content="Horizontal" />
+                        </ComboBox>
+                        <ComboBox x:Name="ModeBox" Width="120" Margin="0,0,8,8"
+                                  SelectedIndex="1" SelectionChanged="OnLayoutChanged">
+                            <ComboBoxItem Content="Start" />
+                            <ComboBoxItem Content="Alternate" />
+                            <ComboBoxItem Content="End" />
+                        </ComboBox>
+                        <CheckBox Content="Reverse" Margin="0,0,8,8"
+                                  IsChecked="{Binding #InteractiveTimeline.Reverse, Mode=TwoWay}" />
+                        <Button Content="Add" Click="OnAdd" Margin="0,0,8,8" />
+                        <Button Content="Remove last" Click="OnRemove" Margin="0,0,8,8" />
+                        <Button Content="Complete pending" Click="OnComplete" Margin="0,0,8,8" />
+                    </WrapPanel>
+                    <wd:Timeline x:Name="InteractiveTimeline" MinHeight="180" MaxHeight="320" Mode="Alternate" />
+                </StackPanel>
+            </wd:GroupBox>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

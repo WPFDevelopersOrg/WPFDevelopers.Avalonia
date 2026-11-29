@@ -17,11 +17,11 @@ public partial class GestureUnlockDemo : UserControl
         {
             Unlock.State = ControlState.Success;
             ResultText.Text = "Pattern accepted.";
-            Toast.Push("Pattern accepted.", ToastIcon.Success);
+            Toast.Push(DemoLanguageManager.Instance.TranslateText("Pattern accepted."), ToastIcon.Success);
             return;
         }
 
         Unlock.State = ControlState.Error;
-        Toast.Push("Pattern rejected. Try again.", ToastIcon.Error);
+        Toast.Push(DemoLanguageManager.Instance.TranslateText("Pattern rejected. Try again."), ToastIcon.Error);
     }
 }

@@ -27,13 +27,13 @@ public partial class CarouselDemo : UserControl
     public ICommand CarouselClickCommand => new DemoCommand(parameter =>
     {
         if (parameter is CarouselSlideModel model)
-            Toast.Push($"Command: clicked {model.Title}", ToastIcon.Success, true);
+            Toast.Push(DemoLanguageManager.Instance.TranslateText($"Command: clicked {model.Title}"), ToastIcon.Success, true);
     });
 
     private void Carousel_ItemClick(object? sender, RoutedEventArgs e)
     {
         if (sender is WPFDevelopers.Avalonia.Controls.Carousel carousel)
-            Toast.Push($"Event: clicked slide {carousel.SelectedIndex + 1}", ToastIcon.Success, true);
+            Toast.Push(DemoLanguageManager.Instance.TranslateText($"Event: clicked slide {carousel.SelectedIndex + 1}"), ToastIcon.Success, true);
     }
 
     public sealed record CarouselSlideModel(string Title, string URL);

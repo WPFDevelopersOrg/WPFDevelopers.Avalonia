@@ -111,10 +111,10 @@ namespace WPFDevelopers.Avalonia.Controls
             overlayGrid.Children.Add(backgroundLayer);
             overlayGrid.Children.Add(contentLayer);
 
-            var vlm = FindVisualLayerManager(control);
-            if (vlm != null)
+            var adornerLayer = AdornerLayer.GetAdornerLayer(control);
+            if (adornerLayer != null)
             {
-                vlm.AdornerLayer.Children.Add(overlayGrid);
+                adornerLayer.Children.Add(overlayGrid);
                 AdornerLayer.SetAdornedElement(overlayGrid, control);
                 control.SetValue(OverlayDataProperty, new OverlayInfo { OverlayGrid = overlayGrid, Mode = OverlayMode.Adorner });
                 control.LayoutUpdated += OnLayoutUpdated;
@@ -168,18 +168,6 @@ namespace WPFDevelopers.Avalonia.Controls
                     info.OverlayGrid.Height = control.Bounds.Height;
                 }
             }
-        }
-
-        private static VisualLayerManager? FindVisualLayerManager(Control control)
-        {
-            Visual? current = control;
-            while (current != null)
-            {
-                if (current is VisualLayerManager vlm)
-                    return vlm;
-                current = current.GetVisualParent();
-            }
-            return null;
         }
 
         private static void TryInsertOverlay(Control control, Grid overlay)

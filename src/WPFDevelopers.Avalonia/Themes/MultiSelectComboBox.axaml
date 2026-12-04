@@ -1,0 +1,132 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:wd="using:WPFDevelopers.Avalonia.Controls">
+
+    <ControlTheme x:Key="{x:Type wd:MultiSelectComboBox}" TargetType="wd:MultiSelectComboBox">
+        <Setter Property="MinHeight" Value="{DynamicResource WD.Height}" />
+        <Setter Property="Template">
+            <ControlTemplate>
+                <Grid ClipToBounds="False">
+                    <Border Name="PART_Border"
+                            Background="{DynamicResource WD.BackgroundBrush}"
+                            BorderBrush="{DynamicResource WD.BaseBrush}"
+                            BorderThickness="1"
+                            CornerRadius="{DynamicResource WD.CornerRadius}">
+                        <Grid ColumnDefinitions="*,Auto" Margin="{DynamicResource WD.Padding}">
+                            <Grid>
+                                <TextBlock Name="PART_PlaceholderText"
+                                           Foreground="{DynamicResource WD.PlaceholderTextBrush}"
+                                           Text="{TemplateBinding PlaceholderText}"
+                                           IsVisible="False"
+                                           TextTrimming="CharacterEllipsis" />
+                                <TextBlock Name="PART_SelectedText"
+                                           Text="{TemplateBinding Text}"
+                                           TextTrimming="CharacterEllipsis"
+                                           VerticalAlignment="Center" />
+                                <WrapPanel Name="PART_SelectedTagsPanel"
+                                           IsVisible="False"
+                                           VerticalAlignment="Center" />
+                            </Grid>
+
+                            <PathIcon Grid.Column="1"
+                                      Name="PART_DropDownGlyph"
+                                      Width="10"
+                                      Margin="4,0,0,0"
+                                      Data="{DynamicResource WD.ChevronDownGeometry}"
+                                      Foreground="{DynamicResource WD.RegularTextBrush}"
+                                      RenderTransform="rotate(0deg)"
+                                      VerticalAlignment="Center"
+                                      IsHitTestVisible="False">
+                                <PathIcon.Transitions>
+                                    <Transitions>
+                                        <TransformOperationsTransition Property="RenderTransform" Duration="0:0:0.15" />
+                                    </Transitions>
+                                </PathIcon.Transitions>
+                            </PathIcon>
+                        </Grid>
+                    </Border>
+
+                    <Popup Name="PART_Popup"
+                           VerticalOffset="{DynamicResource WD.PopupVerticalOffset}"
+                           IsOpen="{TemplateBinding IsDropDownOpen, Mode=TwoWay}"
+                           IsLightDismissEnabled="True"
+                           MaxHeight="{TemplateBinding MaxDropDownHeight}">
+                        <Border Name="PART_DropDownBorder"
+                                Background="{DynamicResource WD.BackgroundBrush}"
+                                BorderBrush="{DynamicResource WD.BaseBrush}"
+                                BorderThickness="1"
+                                Width="{Binding Bounds.Width, RelativeSource={RelativeSource TemplatedParent}}"
+                                CornerRadius="{DynamicResource WD.CornerRadius}"
+                                Padding="8"
+                                Opacity="0"
+                                RenderTransformOrigin="50%,0%"
+                                MaxHeight="{TemplateBinding MaxDropDownHeight}">
+                            <Border.RenderTransform>
+                                <TransformOperations>translateY(-6px)</TransformOperations>
+                            </Border.RenderTransform>
+                            <Border.Transitions>
+                                <Transitions>
+                                    <DoubleTransition Property="Opacity" Duration="0:0:0.16" />
+                                    <TransformOperationsTransition Property="RenderTransform" Duration="0:0:0.16" />
+                                </Transitions>
+                            </Border.Transitions>
+                            <StackPanel Spacing="8">
+                                <CheckBox Name="PART_SelectAll"
+                                          
+                                          IsVisible="{TemplateBinding IsSelectAllActive}"
+                                          Content="{TemplateBinding SelectAllContent}" />
+
+                                <TextBox Name="PART_SearchBox"
+                                         IsVisible="{TemplateBinding IsSearch}"
+                                         PlaceholderText="{TemplateBinding SearchWatermark}" />
+
+                                <ScrollViewer MaxHeight="280"
+                                              HorizontalScrollBarVisibility="Disabled"
+                                              VerticalScrollBarVisibility="Auto">
+                                    <ListBox Name="PART_ListBox"
+                                             BorderThickness="0"
+                                             Background="Transparent">
+                                        <ListBox.Styles>
+                                            <Style Selector="ListBoxItem">
+                                                <Setter Property="Padding" Value="0" />
+                                                <Setter Property="MinHeight" Value="{DynamicResource WD.Height}" />
+                                            </Style>
+                                            <Style Selector="ListBoxItem:selected:not(:pointerover) /template/ Border#border">
+                                                <Setter Property="Background" Value="Transparent" />
+                                            </Style>
+                                            <Style Selector="ListBoxItem:selected:pointerover /template/ Border#border">
+                                                <Setter Property="Background" Value="{DynamicResource WD.BaseMoveBrush}" />
+                                            </Style>
+                                        </ListBox.Styles>
+                                    </ListBox>
+                                </ScrollViewer>
+                            </StackPanel>
+                        </Border>
+                    </Popup>
+                </Grid>
+            </ControlTemplate>
+        </Setter>
+
+        <Style Selector="^:focus /template/ Border#PART_Border">
+            <Setter Property="BorderBrush" Value="{DynamicResource WD.PrimaryBrush}" />
+        </Style>
+
+        <Style Selector="^:pointerover /template/ Border#PART_Border">
+            <Setter Property="BorderBrush" Value="{DynamicResource WD.PrimaryBrush}" />
+        </Style>
+
+        <Style Selector="^[IsDropDownOpen=true] /template/ Border#PART_DropDownBorder">
+            <Setter Property="Opacity" Value="1" />
+            <Setter Property="RenderTransform">
+                <TransformOperations>translateY(0)</TransformOperations>
+            </Setter>
+        </Style>
+
+        <Style Selector="^[IsDropDownOpen=true] /template/ PathIcon#PART_DropDownGlyph">
+            <Setter Property="RenderTransform">
+                <TransformOperations>rotate(180deg)</TransformOperations>
+            </Setter>
+        </Style>
+    </ControlTheme>
+
+</ResourceDictionary>

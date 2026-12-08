@@ -2,12 +2,22 @@
 using Avalonia.Controls;
 using Avalonia.Controls.Primitives;
 using Avalonia.Interactivity;
+using Avalonia.Media;
 using System.Windows.Input;
 
 namespace WPFDevelopers.Avalonia.Controls
 {
     public class Tag : ContentControl
     {
+        public static readonly StyledProperty<string?> LabelProperty =
+            AvaloniaProperty.Register<Tag, string?>(nameof(Label));
+
+        public static readonly StyledProperty<IBrush?> LabelBackgroundProperty =
+            AvaloniaProperty.Register<Tag, IBrush?>(nameof(LabelBackground), Brushes.DimGray);
+
+        public static readonly StyledProperty<IBrush?> LabelForegroundProperty =
+            AvaloniaProperty.Register<Tag, IBrush?>(nameof(LabelForeground), Brushes.White);
+
         public static readonly StyledProperty<bool> IsCloseProperty =
             AvaloniaProperty.Register<Tag, bool>(nameof(IsClose), true);
 
@@ -28,6 +38,24 @@ namespace WPFDevelopers.Avalonia.Controls
         {
             get => GetValue(IsCloseProperty);
             set => SetValue(IsCloseProperty, value);
+        }
+
+        public string? Label
+        {
+            get => GetValue(LabelProperty);
+            set => SetValue(LabelProperty, value);
+        }
+
+        public IBrush? LabelBackground
+        {
+            get => GetValue(LabelBackgroundProperty);
+            set => SetValue(LabelBackgroundProperty, value);
+        }
+
+        public IBrush? LabelForeground
+        {
+            get => GetValue(LabelForegroundProperty);
+            set => SetValue(LabelForegroundProperty, value);
         }
 
         public ICommand? CloseCommand

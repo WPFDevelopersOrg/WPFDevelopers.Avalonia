@@ -3,6 +3,8 @@ using Avalonia.Controls;
 using Avalonia.Controls.Primitives;
 using Avalonia.Interactivity;
 using Avalonia.Media;
+using Avalonia.VisualTree;
+using WPFDevelopers.Avalonia;
 
 namespace WPFDevelopers.Avalonia.Controls
 {
@@ -96,9 +98,22 @@ namespace WPFDevelopers.Avalonia.Controls
             if (_buttonNo != null)
                 _buttonNo.Click += ButtonNo_Click;
 
+            UpdateButtonContent();
             ApplyButtons(Buttons);
         }
 
+        protected override void OnAttachedToVisualTree(VisualTreeAttachmentEventArgs e)
+        {
+            base.OnAttachedToVisualTree(e);
+            LanguageManager.Instance.PropertyChanged += OnLanguageChanged;
+            UpdateButtonContent();
+        }
+
+        protected override void OnDetachedFromVisualTree(VisualTreeAttachmentEventArgs e)
+        {
+            LanguageManager.Instance.PropertyChanged -= OnLanguageChanged;
+            base.OnDetachedFromVisualTree(e);
+        }
 
         protected override void OnPropertyChanged(AvaloniaPropertyChangedEventArgs change)
         {
@@ -122,6 +137,21 @@ namespace WPFDevelopers.Avalonia.Controls
                 _messageText.Text = Message;
             if (_pathIcon != null)
                 ApplyIcon(Icon);
+        }
+
+        private void OnLanguageChanged(object? sender, System.ComponentModel.PropertyChangedEventArgs e)
+        {
+            if (e.PropertyName == "Item[]")
+                UpdateButtonContent();
+        }
+
+        private void UpdateButtonContent()
+        {
+            var language = LanguageManager.Instance;
+            if (_buttonOK != null) _buttonOK.Content = language["OK"];
+            if (_buttonCancel != null) _buttonCancel.Content = language["Cancel"];
+            if (_buttonYes != null) _buttonYes.Content = language["Yes"];
+            if (_buttonNo != null) _buttonNo.Content = language["No"];
         }
 
         private void ApplyIcon(MessageBoxImage icon)

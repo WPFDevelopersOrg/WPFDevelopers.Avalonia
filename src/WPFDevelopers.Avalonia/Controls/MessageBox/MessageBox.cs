@@ -3,6 +3,8 @@ using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Media;
+using Avalonia.Threading;
+using WPFDevelopers.Avalonia.Helpers;
 
 namespace WPFDevelopers.Avalonia.Controls
 {
@@ -100,47 +102,35 @@ namespace WPFDevelopers.Avalonia.Controls
         private static async Task<MessageBoxResult> ShowInternalAsync(string message, string caption, MessageBoxButton button, MessageBoxImage icon, Window? owner)
         {
             var msgBox = new WDMessageBox(message, caption, button, icon);
-            msgBox.WindowStartupLocation = WindowStartupLocation.Manual;
+            msgBox.WindowStartupLocation = owner != null
+                ? WindowStartupLocation.Manual
+                : WindowStartupLocation.CenterScreen;
             msgBox.ShowInTaskbar = false;
             msgBox.CanResize = false;
             msgBox.Background = Brushes.Transparent;
-            msgBox.Opened += (_, _) =>
-            {
-                if (owner == null)
-                    return;
-                var scale = owner.RenderScaling;
-                var width = msgBox.Bounds.Width;
-                var height = msgBox.Bounds.Height;
-                var ownerWidth = owner.Bounds.Width * scale;
-                var ownerHeight = owner.Bounds.Height * scale;
-                var x = owner.Position.X +
-                        (int)((ownerWidth - width) / 2);
-                var y = owner.Position.Y +
-                        (int)((ownerHeight - height) / 2);
-                msgBox.Position = new PixelPoint(x, y);
-            };
             if (owner != null)
             {
-                var p = owner.Position;
-                owner.Position = new PixelPoint(p.X + 1, p.Y);
-                owner.Position = p;
-                var scale = owner.RenderScaling;
                 const int dialogWidth = 380;
                 const int dialogHeight = 180;
                 msgBox.Width = dialogWidth;
                 msgBox.Height = dialogHeight;
-                var ownerWidth = owner.Bounds.Width * scale;
-                var ownerHeight = owner.Bounds.Height * scale;
-                var x = owner.Position.X +
-                        (int)((ownerWidth - dialogWidth) / 2);
-
-                var y = owner.Position.Y +
-                        (int)((ownerHeight - dialogHeight) / 2);
-                msgBox.Position = new PixelPoint(x, y);
-                await msgBox.ShowDialog(owner);
+                msgBox.Opened += (_, _) =>
+                {
+                    Dispatcher.UIThread.Post(() =>
+                    {
+                        var ownerCenter = owner.PointToScreen(new Point(
+                            owner.ClientSize.Width / 2,
+                            owner.ClientSize.Height / 2));
+                        var dialogScale = msgBox.RenderScaling;
+                        var x = ownerCenter.X - (int)System.Math.Round(msgBox.Bounds.Width * dialogScale / 2);
+                        var y = ownerCenter.Y - (int)System.Math.Round(msgBox.Bounds.Height * dialogScale / 2);
+                        msgBox.Position = new PixelPoint(x, y);
+                    }, DispatcherPriority.Render);
+                };
+                await msgBox.MaskShowDialog(owner);
                 return msgBox.Result;
             }
-            await msgBox.ShowDialog((Window)null!);
+            await msgBox.MaskShowDialog(null);
             return msgBox.Result;
         }
 

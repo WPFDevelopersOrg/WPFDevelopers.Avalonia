@@ -55,7 +55,7 @@ namespace WPFDevelopers.Avalonia.Controls
         public WDMessageBox(string message,string caption,MessageBoxButton button,MessageBoxImage icon,double buttonCornerRadius = 0)
         {
             SizeToContent = SizeToContent.WidthAndHeight;
-            SystemDecorations = SystemDecorations.None;
+            WindowDecorations = WindowDecorations.None;
             Background = Brushes.Transparent;
             CanResize = false;
             ShowInTaskbar = false;

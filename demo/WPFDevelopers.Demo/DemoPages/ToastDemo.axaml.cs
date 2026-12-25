@@ -10,16 +10,16 @@ namespace WPFDevelopers.Demo.DemoPages
         {
             InitializeComponent();
             var toastInfoBtn = this.FindControl<Button>("ToastInfoBtn");
-            if (toastInfoBtn != null) toastInfoBtn.Click += (_, _) => Toast.Push("This is an info toast message.", ToastIcon.Info);
+            if (toastInfoBtn != null) toastInfoBtn.Click += (_, _) => Toast.Push(DemoLanguageManager.Instance.TranslateText("This is an info toast message."), ToastIcon.Info);
 
             var toastSuccessBtn = this.FindControl<Button>("ToastSuccessBtn");
-            if (toastSuccessBtn != null) toastSuccessBtn.Click += (_, _) => Toast.Push("Operation completed successfully!", ToastIcon.Success);
+            if (toastSuccessBtn != null) toastSuccessBtn.Click += (_, _) => Toast.Push(DemoLanguageManager.Instance.TranslateText("Operation completed successfully!"), ToastIcon.Success);
 
             var toastWarningBtn = this.FindControl<Button>("ToastWarningBtn");
-            if (toastWarningBtn != null) toastWarningBtn.Click += (_, _) => Toast.Push("Warning: please check your input.", ToastIcon.Warning);
+            if (toastWarningBtn != null) toastWarningBtn.Click += (_, _) => Toast.Push(DemoLanguageManager.Instance.TranslateText("Warning: please check your input."), ToastIcon.Warning);
 
             var toastErrorBtn = this.FindControl<Button>("ToastErrorBtn");
-            if (toastErrorBtn != null) toastErrorBtn.Click += (_, _) => Toast.Push("An error occurred. Please try again.", ToastIcon.Error);
+            if (toastErrorBtn != null) toastErrorBtn.Click += (_, _) => Toast.Push(DemoLanguageManager.Instance.TranslateText("An error occurred. Please try again."), ToastIcon.Error);
 
             var toastClearBtn = this.FindControl<Button>("ToastClearBtn");
             if (toastClearBtn != null) toastClearBtn.Click += (_, _) => Toast.Clear();

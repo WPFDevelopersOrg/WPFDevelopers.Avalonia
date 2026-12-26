@@ -2,66 +2,103 @@
     x:Class="WPFDevelopers.Demo.DemoPages.ThemeDemo"
     xmlns="https://github.com/avaloniaui"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:demo="using:WPFDevelopers.Demo"
     xmlns:local="using:WPFDevelopers.Demo.DemoPages"
     xmlns:wd="https://github.com/WPFDevelopersOrg/WPFDevelopers.Avalonia">
     <StackPanel Spacing="16">
-        <Image
-                Width="120"
-                Height="120"
-                Margin="0,5"
-                Source="avares://WPFDevelopers.Demo/Assets/WPFDevelopers.ico" />
-        <TextBlock HorizontalAlignment="Center" FontSize="18" FontWeight="SemiBold" Text="Theme" />
+        <TextBlock
+            FontSize="18"
+            FontWeight="SemiBold"
+            Text="个性化" />
 
-       <ItemsControl x:Name="ColorItemsControl">
-                <ItemsControl.ItemsPanel>
-                    <ItemsPanelTemplate>
-                        <WrapPanel HorizontalAlignment="Center" ItemSpacing="4" />
-                    </ItemsPanelTemplate>
-                </ItemsControl.ItemsPanel>
-                <ItemsControl.ItemTemplate>
-                    <DataTemplate DataType="local:ColorOption">
-                        <RadioButton
-                            Width="25"
-                            Height="25"
-                            Margin="1"
-                            CornerRadius="30"
-                            GroupName="ColorGroup"
-                            IsCheckedChanged="OnColorRadioButtonChecked"
-                            Tag="{Binding}">
-                            <RadioButton.Template>
-                                <ControlTemplate>
-                                    <Border
-                                        Name="border"
-                                        Background="{Binding Color}"
-                                        BorderBrush="{DynamicResource WD.BaseBrush}"
-                                        BorderThickness="2"
-                                        CornerRadius="{TemplateBinding CornerRadius}">
-                                        <PathIcon
-                                            Width="14"
-                                            Height="14"
-                                            Data="M9 20.42l-6.21-6.21 2.83-2.83L9 14.77l9.88-9.88 2.83 2.83z"
-                                            Foreground="White"
-                                            IsVisible="{Binding IsChecked, RelativeSource={RelativeSource TemplatedParent}}" />
-                                    </Border>
-                                </ControlTemplate>
-                            </RadioButton.Template>
-                            <ToolTip.Tip>
-                                <TextBlock Text="{Binding Name}" />
-                            </ToolTip.Tip>
-                        </RadioButton>
-                    </DataTemplate>
-                </ItemsControl.ItemTemplate>
-            </ItemsControl>
-
+        <TextBlock Text="主题色" />
         <StackPanel
-            HorizontalAlignment="Center"
+            HorizontalAlignment="Left"
             Orientation="Horizontal"
             Spacing="10">
-            <TextBlock VerticalAlignment="Center" Text="Theme:" />
-            <Button
-                Name="ThemeToggle"
-                Content="Switch to Dark"
-                Theme="{StaticResource wd-primary}" />
+            <TextBlock VerticalAlignment="Center" Text="{demo:DemoLanguage Key=Language}" />
+            <ComboBox x:Name="LanguageComboBox"
+                      Width="120"
+                      SelectionChanged="OnLanguageSelectionChanged">
+                <ComboBoxItem Tag="zh-CN" Content="简体中文" />
+                <ComboBoxItem Tag="en-US" Content="English" />
+                <ComboBoxItem Tag="ko-KR" Content="한국어" />
+            </ComboBox>
+        </StackPanel>
+        <ItemsControl x:Name="ColorItemsControl">
+            <ItemsControl.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <WrapPanel ItemSpacing="4" />
+                </ItemsPanelTemplate>
+            </ItemsControl.ItemsPanel>
+            <ItemsControl.ItemTemplate>
+                <DataTemplate DataType="local:ColorOption">
+                    <RadioButton
+                        Width="25"
+                        Height="25"
+                        Margin="1"
+                        AutomationProperties.Name="{Binding Name}"
+                        CornerRadius="30"
+                        GroupName="ColorGroup"
+                        IsChecked="{Binding IsSelected, Mode=TwoWay}"
+                        IsCheckedChanged="OnColorRadioButtonChecked"
+                        Tag="{Binding}">
+                        <RadioButton.Template>
+                            <ControlTemplate>
+                                <Border
+                                    Name="border"
+                                    Background="{Binding Color}"
+                                    BorderBrush="{DynamicResource WD.BaseBrush}"
+                                    BorderThickness="2"
+                                    CornerRadius="{TemplateBinding CornerRadius}">
+                                    <PathIcon
+                                        Width="14"
+                                        Height="14"
+                                        Data="M9 20.42l-6.21-6.21 2.83-2.83L9 14.77l9.88-9.88 2.83 2.83z"
+                                        Foreground="White"
+                                        IsVisible="{Binding IsChecked, RelativeSource={RelativeSource TemplatedParent}}" />
+                                </Border>
+                            </ControlTemplate>
+                        </RadioButton.Template>
+                        <ToolTip.Tip>
+                            <TextBlock Text="{Binding Name}" />
+                        </ToolTip.Tip>
+                    </RadioButton>
+                </DataTemplate>
+            </ItemsControl.ItemTemplate>
+        </ItemsControl>
+
+        <StackPanel
+            HorizontalAlignment="Left"
+            Orientation="Horizontal"
+            Spacing="10">
+            <TextBlock VerticalAlignment="Center" Text="Light | Dark" />
+            <wd:SwitchButton
+                x:Name="ThemeSwitch"
+                HorizontalAlignment="Left"
+                AutomationProperties.Name="深色主题"
+                Click="OnThemeSwitchClick">
+                <wd:SwitchButton.UncheckedContent>
+                    <Border
+                        Width="20"
+                        Height="20"
+                        Background="{DynamicResource WD.PrimaryMouseOverBrush}"
+                        CornerRadius="10">
+                        <PathIcon
+                            Width="16"
+                            Height="16"
+                            Data="M12 2a10 10 0 1 0 10 10A7 7 0 0 1 12 2Z"
+                            Foreground="{DynamicResource WD.PrimaryTextBrush}" />
+                    </Border>
+                </wd:SwitchButton.UncheckedContent>
+                <wd:SwitchButton.CheckedContent>
+                    <PathIcon
+                        Width="18"
+                        Height="18"
+                        Data="M12 19a7 7 0 1 1 0-14 7 7 0 0 1 0 14Zm0-1.5a5.5 5.5 0 1 0 0-11 5.5 5.5 0 1 0 0 11Zm-5.657.157a.75.75 0 0 1 0 1.06l-1.768 1.768a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734l1.767-1.768a.75.75 0 0 1 1.061 0ZM3.515 3.515a.75.75 0 0 1 1.06 0l1.768 1.768a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L3.515 4.575a.75.75 0 0 1 0-1.06ZM12 0a.75.75 0 0 1 .75.75v2.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 12 0ZM4 12a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h2.5A.75.75 0 0 1 4 12Zm8 8a.75.75 0 0 1 .75.75v2.5a.75.75 0 0 1-1.5 0v-2.5A.75.75 0 0 1 12 20Zm12-8a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h2.5A.75.75 0 0 1 24 12Zm-6.343 5.657a.75.75 0 0 1 1.06 0l1.768 1.768a.751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018l-1.768-1.767a.75.75 0 0 1 0-1.061Zm2.828-14.142a.75.75 0 0 1 0 1.06l-1.768 1.768a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042l1.767-1.768a.75.75 0 0 1 1.061 0Z"
+                        Foreground="{DynamicResource WD.PrimaryTextBrush}" />
+                </wd:SwitchButton.CheckedContent>
+            </wd:SwitchButton>
         </StackPanel>
     </StackPanel>
 </UserControl>

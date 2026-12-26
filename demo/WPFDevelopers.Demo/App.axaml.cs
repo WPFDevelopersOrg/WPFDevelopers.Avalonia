@@ -11,6 +11,7 @@ namespace WPFDevelopers.Demo
     {
         public override void Initialize()
         {
+            DemoLanguageManager.Instance.Initialize();
             AvaloniaXamlLoader.Load(this);
         }
 

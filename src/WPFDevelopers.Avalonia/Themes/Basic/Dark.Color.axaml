@@ -26,6 +26,9 @@
     <Color x:Key="WD.BaseMoveColor">#42414F</Color>
     <SolidColorBrush x:Key="WD.BaseMoveBrush" Color="{StaticResource WD.BaseMoveColor}" />
 
+    <Color x:Key="WD.BaseSelectedMoveColor">#2D2D2D</Color>
+    <SolidColorBrush x:Key="WD.BaseSelectedMoveBrush" Color="{StaticResource WD.BaseSelectedMoveColor}" />
+
     <Color x:Key="WD.LighterColor">#202020</Color>
     <SolidColorBrush x:Key="WD.LighterBrush" Color="{StaticResource WD.LighterColor}" />
 

@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="MainWindowTitle" xml:space="preserve"><value>WPFDevelopers 데모</value></data>
+  <data name="SearchControl" xml:space="preserve"><value>컨트롤 검색</value></data>
+  <data name="Home" xml:space="preserve"><value>홈</value></data>
+  <data name="Custom" xml:space="preserve"><value>사용자 지정</value></data>
+  <data name="Basic" xml:space="preserve"><value>기본 컨트롤</value></data>
+  <data name="Language" xml:space="preserve"><value>언어</value></data>
+  <data name="Close" xml:space="preserve"><value>닫기</value></data>
+  <data name="ViewSource" xml:space="preserve"><value>소스 보기</value></data>
+  <data name="SourceCodeTitle" xml:space="preserve"><value>{0} 예제 소스</value></data>
+  <data name="ExitCaption" xml:space="preserve"><value>종료</value></data>
+  <data name="TrayShow" xml:space="preserve"><value>표시</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>종료</value></data>
+  <data name="ExitConfirmation" xml:space="preserve"><value>종료하시겠습니까?</value></data>
+  <data name="WindowDemoTitle" xml:space="preserve"><value>창</value></data>
+  <data name="WindowDemoDescription" xml:space="preserve"><value>Windows에서는 WD 제목 표시줄을 사용하고 다른 플랫폼에서는 기본 창으로 대체됩니다. 창을 열어 이동, 크기 조정, 창 버튼 및 제목 표시줄 테마 메뉴를 테스트하세요.</value></data>
+  <data name="WindowNormalTitle" xml:space="preserve"><value>Normal · 기본 제목 표시줄</value></data>
+  <data name="WindowNormalDescription" xml:space="preserve"><value>TitleBarMode=Normal은 기본 높이와 표준 창 버튼을 사용합니다. 테마 메뉴에서 시스템 설정을 따르거나 밝은 모드와 어두운 모드를 선택할 수 있습니다.</value></data>
+  <data name="OpenNormalWindow" xml:space="preserve"><value>일반 창 열기</value></data>
+  <data name="WindowHighTitle" xml:space="preserve"><value>High · 제목 표시줄 도구 영역</value></data>
+  <data name="WindowHighDescription" xml:space="preserve"><value>TitleBarMode=High는 TitleBarLayout을 통해 제목과 창 버튼 사이에 대화형 콘텐츠와 테마 메뉴를 추가합니다.</value></data>
+  <data name="OpenHighWindow" xml:space="preserve"><value>높은 제목 표시줄 창 열기</value></data>
+  <data name="WindowCustomTitle" xml:space="preserve"><value>None · 사용자 지정 제목 표시줄</value></data>
+  <data name="WindowCustomDescription" xml:space="preserve"><value>TitleBarMode=None은 TitleBar와 TitleHeight로 제목 표시줄을 사용자 지정하며 이동 영역과 최소화, 최대화, 닫기 작업을 제공합니다.</value></data>
+  <data name="OpenCustomWindow" xml:space="preserve"><value>사용자 지정 제목 표시줄 창 열기</value></data>
+  <data name="WindowDialogTitle" xml:space="preserve"><value>ShowDialog · 모달 창</value></data>
+  <data name="WindowDialogDescription" xml:space="preserve"><value>CenterOwner와 CanResize=False를 사용하고 ShowDialog&lt;bool&gt;로 확인 또는 취소 결과를 기다립니다.</value></data>
+  <data name="OpenDialog" xml:space="preserve"><value>모달 창 열기</value></data>
+  <data name="DialogNotOpened" xml:space="preserve"><value>모달 창을 아직 열지 않았습니다.</value></data>
+  <data name="DialogConfirmed" xml:space="preserve"><value>결과: 확인됨 (True)</value></data>
+  <data name="DialogCancelled" xml:space="preserve"><value>결과: 취소 또는 닫힘 (False)</value></data>
+  <data name="About" xml:space="preserve"><value>정보</value></data>
+  <data name="About this application" xml:space="preserve"><value>이 애플리케이션 정보</value></data>
+  <data name="Account" xml:space="preserve"><value>계정</value></data>
+  <data name="Active" xml:space="preserve"><value>활성</value></data>
+  <data name="Activity" xml:space="preserve"><value>활동</value></data>
+  <data name="Add" xml:space="preserve"><value>추가</value></data>
+  <data name="Advanced" xml:space="preserve"><value>고급</value></data>
+  <data name="Advanced settings content" xml:space="preserve"><value>고급 설정 내용</value></data>
+  <data name="After separator" xml:space="preserve"><value>구분선 다음</value></data>
+  <data name="Age" xml:space="preserve"><value>나이</value></data>
+  <data name="Alternate" xml:space="preserve"><value>교차</value></data>
+  <data name="AutoCompleteBox" xml:space="preserve"><value>자동 완성 상자</value></data>
+  <data name="Badge" xml:space="preserve"><value>배지</value></data>
+  <data name="Bottom" xml:space="preserve"><value>아래쪽</value></data>
+  <data name="Bottom drawer" xml:space="preserve"><value>아래쪽 서랍</value></data>
+  <data name="Buttons" xml:space="preserve"><value>버튼</value></data>
+  <data name="Carousel" xml:space="preserve"><value>캐러셀</value></data>
+  <data name="CheckBox" xml:space="preserve"><value>확인란</value></data>
+  <data name="CheckBox (checked)" xml:space="preserve"><value>확인란 (선택됨)</value></data>
+  <data name="CheckBox (indeterminate)" xml:space="preserve"><value>확인란 (미정)</value></data>
+  <data name="CheckBox (unchecked)" xml:space="preserve"><value>확인란 (선택 안 됨)</value></data>
+  <data name="Child {0}" xml:space="preserve"><value>하위 노드 {0}</value></data>
+  <data name="Choose an action to see the event result." xml:space="preserve"><value>이벤트 결과를 보려면 동작을 선택하세요.</value></data>
+  <data name="Clear" xml:space="preserve"><value>지우기</value></data>
+  <data name="Clear codes" xml:space="preserve"><value>코드 지우기</value></data>
+  <data name="Clear password" xml:space="preserve"><value>비밀번호 지우기</value></data>
+  <data name="Clear text" xml:space="preserve"><value>텍스트 지우기</value></data>
+  <data name="Click the main button to execute, or choose an action from the dropdown." xml:space="preserve"><value>기본 버튼을 클릭하여 실행하거나 드롭다운에서 동작을 선택하세요.</value></data>
+  <data name="ColorPicker" xml:space="preserve"><value>색상 선택기</value></data>
+  <data name="ComboBox" xml:space="preserve"><value>콤보 상자</value></data>
+  <data name="Compact" xml:space="preserve"><value>축소</value></data>
+  <data name="Complete pending" xml:space="preserve"><value>대기 항목 완료</value></data>
+  <data name="Confirmation" xml:space="preserve"><value>확인</value></data>
+  <data name="ContextMenu" xml:space="preserve"><value>상황에 맞는 메뉴</value></data>
+  <data name="Copy" xml:space="preserve"><value>복사</value></data>
+  <data name="Create" xml:space="preserve"><value>만들기</value></data>
+  <data name="Create a service site" xml:space="preserve"><value>서비스 사이트 만들기</value></data>
+  <data name="Create your account and sign in." xml:space="preserve"><value>계정을 만들고 로그인하세요.</value></data>
+  <data name="Cut" xml:space="preserve"><value>잘라내기</value></data>
+  <data name="Danger" xml:space="preserve"><value>위험</value></data>
+  <data name="Data-bound images" xml:space="preserve"><value>데이터 바인딩 이미지</value></data>
+  <data name="DataGrid" xml:space="preserve"><value>데이터 표</value></data>
+  <data name="DataGrid pagination (page size and quick jump are enabled)" xml:space="preserve"><value>표 페이지 나누기 (페이지 크기 및 빠른 이동 사용)</value></data>
+  <data name="Date &amp; Time" xml:space="preserve"><value>날짜 및 시간</value></data>
+  <data name="Day" xml:space="preserve"><value>일</value></data>
+  <data name="Default" xml:space="preserve"><value>기본</value></data>
+  <data name="Default Tag" xml:space="preserve"><value>기본 태그</value></data>
+  <data name="Default variants" xml:space="preserve"><value>기본 스타일</value></data>
+  <data name="Department" xml:space="preserve"><value>부서</value></data>
+  <data name="Deploy" xml:space="preserve"><value>배포</value></data>
+  <data name="Develop" xml:space="preserve"><value>개발</value></data>
+  <data name="Dot Badge" xml:space="preserve"><value>점 배지</value></data>
+  <data name="downloads" xml:space="preserve"><value>다운로드</value></data>
+  <data name="Dialog" xml:space="preserve"><value>대화 상자</value></data>
+  <data name="Drawer" xml:space="preserve"><value>서랍</value></data>
+  <data name="Dynamic items / Mode / Reverse" xml:space="preserve"><value>동적 항목 / 모드 / 역순</value></data>
+  <data name="Edit" xml:space="preserve"><value>편집</value></data>
+  <data name="End" xml:space="preserve"><value>끝</value></data>
+  <data name="Enter 1234 to succeed. An incorrect code is cleared after 1.5 seconds." xml:space="preserve"><value>1234를 입력하면 성공합니다. 잘못된 코드는 1.5초 후 지워집니다.</value></data>
+  <data name="Enter password here..." xml:space="preserve"><value>비밀번호를 입력하세요…</value></data>
+  <data name="Enter text here..." xml:space="preserve"><value>텍스트를 입력하세요…</value></data>
+  <data name="Error" xml:space="preserve"><value>오류</value></data>
+  <data name="Exit" xml:space="preserve"><value>종료</value></data>
+  <data name="Expander" xml:space="preserve"><value>확장 패널</value></data>
+  <data name="Expander1" xml:space="preserve"><value>확장 패널 1</value></data>
+  <data name="File" xml:space="preserve"><value>파일</value></data>
+  <data name="Fill in your personal information." xml:space="preserve"><value>개인 정보를 입력하세요.</value></data>
+  <data name="Filled Danger" xml:space="preserve"><value>위험 채우기</value></data>
+  <data name="Filled Success" xml:space="preserve"><value>성공 채우기</value></data>
+  <data name="Filled Warning" xml:space="preserve"><value>경고 채우기</value></data>
+  <data name="General" xml:space="preserve"><value>일반</value></data>
+  <data name="General settings content" xml:space="preserve"><value>일반 설정 내용</value></data>
+  <data name="GestureUnlock" xml:space="preserve"><value>패턴 잠금 해제</value></data>
+  <data name="GitHub stars" xml:space="preserve"><value>GitHub 스타</value></data>
+  <data name="Grandchild {0}" xml:space="preserve"><value>하위 하위 노드 {0}</value></data>
+  <data name="GridSplitter" xml:space="preserve"><value>그리드 분할기</value></data>
+  <data name="Group Title" xml:space="preserve"><value>그룹 제목</value></data>
+  <data name="GroupBox" xml:space="preserve"><value>그룹 상자</value></data>
+  <data name="Header content" xml:space="preserve"><value>머리글 내용</value></data>
+  <data name="Help" xml:space="preserve"><value>도움말</value></data>
+  <data name="Horizontal" xml:space="preserve"><value>가로</value></data>
+  <data name="Horizontal / Alternate / Labels" xml:space="preserve"><value>가로 / 교차 / 레이블</value></data>
+  <data name="Horizontal splitter - resize rows" xml:space="preserve"><value>가로 분할기 - 행 크기 조정</value></data>
+  <data name="HyperlinkButton" xml:space="preserve"><value>하이퍼링크 버튼</value></data>
+  <data name="Icons" xml:space="preserve"><value>아이콘</value></data>
+  <data name="ID" xml:space="preserve"><value>번호</value></data>
+  <data name="Info" xml:space="preserve"><value>알림</value></data>
+  <data name="Inline" xml:space="preserve"><value>인라인</value></data>
+  <data name="Inline label" xml:space="preserve"><value>인라인 레이블</value></data>
+  <data name="Item Five" xml:space="preserve"><value>항목 5</value></data>
+  <data name="Item Four" xml:space="preserve"><value>항목 4</value></data>
+  <data name="Item One" xml:space="preserve"><value>항목 1</value></data>
+  <data name="Item Six" xml:space="preserve"><value>항목 6</value></data>
+  <data name="Item Three" xml:space="preserve"><value>항목 3</value></data>
+  <data name="Item Two" xml:space="preserve"><value>항목 2</value></data>
+  <data name="Label &amp; Separator" xml:space="preserve"><value>레이블 및 구분선</value></data>
+  <data name="label colors" xml:space="preserve"><value>레이블 색상</value></data>
+  <data name="Lable Loading" xml:space="preserve"><value>텍스트 로딩</value></data>
+  <data name="Lable Mask" xml:space="preserve"><value>텍스트 마스크</value></data>
+  <data name="Left" xml:space="preserve"><value>왼쪽</value></data>
+  <data name="Left drawer" xml:space="preserve"><value>왼쪽 서랍</value></data>
+  <data name="license" xml:space="preserve"><value>라이선스</value></data>
+  <data name="Light | Dark" xml:space="preserve"><value>밝게 | 어둡게</value></data>
+  <data name="ListBox" xml:space="preserve"><value>목록 상자</value></data>
+  <data name="Loading" xml:space="preserve"><value>로딩</value></data>
+  <data name="Main Content" xml:space="preserve"><value>기본 내용</value></data>
+  <data name="Mask" xml:space="preserve"><value>마스크</value></data>
+  <data name="Menu" xml:space="preserve"><value>메뉴</value></data>
+  <data name="MessageBox" xml:space="preserve"><value>메시지 상자</value></data>
+  <data name="Messages" xml:space="preserve"><value>메시지</value></data>
+  <data name="Month" xml:space="preserve"><value>월</value></data>
+  <data name="Multi-column ItemTemplate" xml:space="preserve"><value>다중 열 항목 템플릿</value></data>
+  <data name="Multiline content keeps the nodes aligned." xml:space="preserve"><value>여러 줄 내용도 노드 정렬을 유지합니다.</value></data>
+  <data name="MultiSelectComboBox" xml:space="preserve"><value>다중 선택 콤보 상자</value></data>
+  <data name="Name" xml:space="preserve"><value>이름</value></data>
+  <data name="Email" xml:space="preserve"><value>이메일</value></data>
+  <data name="Invalid email address." xml:space="preserve"><value>이메일 주소 형식이 올바르지 않습니다.</value></data>
+  <data name="Network problems being solved" xml:space="preserve"><value>네트워크 문제 해결 중</value></data>
+  <data name="New" xml:space="preserve"><value>새로 만들기</value></data>
+  <data name="Next" xml:space="preserve"><value>다음</value></data>
+  <data name="Non-closable" xml:space="preserve"><value>닫기 불가</value></data>
+  <data name="Normal" xml:space="preserve"><value>일반</value></data>
+  <data name="Notifications" xml:space="preserve"><value>알림</value></data>
+  <data name="NuGet downloads" xml:space="preserve"><value>NuGet 다운로드</value></data>
+  <data name="NumericUpDown" xml:space="preserve"><value>숫자 입력 상자</value></data>
+  <data name="Only digits are accepted. Use Ctrl+V to paste a code, arrow keys to navigate, and Backspace to delete." xml:space="preserve"><value>숫자만 입력할 수 있습니다. Ctrl+V로 코드를 붙여넣고 방향키로 이동하며 Backspace로 삭제하세요.</value></data>
+  <data name="Open" xml:space="preserve"><value>열기</value></data>
+  <data name="Open bottom drawer" xml:space="preserve"><value>아래쪽 서랍 열기</value></data>
+  <data name="Open left drawer" xml:space="preserve"><value>왼쪽 서랍 열기</value></data>
+  <data name="Open right drawer" xml:space="preserve"><value>오른쪽 서랍 열기</value></data>
+  <data name="Open top drawer" xml:space="preserve"><value>위쪽 서랍 열기</value></data>
+  <data name="Option {0}" xml:space="preserve"><value>옵션 {0}</value></data>
+  <data name="OtpBox" xml:space="preserve"><value>인증 코드 입력 상자</value></data>
+  <data name="Overlay" xml:space="preserve"><value>오버레이</value></data>
+  <data name="Overview" xml:space="preserve"><value>개요</value></data>
+  <data name="Pagination" xml:space="preserve"><value>페이지 나누기</value></data>
+  <data name="Pane" xml:space="preserve"><value>창</value></data>
+  <data name="Paste" xml:space="preserve"><value>붙여넣기</value></data>
+  <data name="Previous" xml:space="preserve"><value>이전</value></data>
+  <data name="Primary" xml:space="preserve"><value>기본 강조</value></data>
+  <data name="Primary Label" xml:space="preserve"><value>강조 레이블</value></data>
+  <data name="Primary variants" xml:space="preserve"><value>강조 스타일</value></data>
+  <data name="Profile" xml:space="preserve"><value>프로필</value></data>
+  <data name="Progress" xml:space="preserve"><value>진행률</value></data>
+  <data name="Question" xml:space="preserve"><value>질문</value></data>
+  <data name="RadioButton" xml:space="preserve"><value>라디오 버튼</value></data>
+  <data name="README Badge（徽章）" xml:space="preserve"><value>README 배지</value></data>
+  <data name="Regular label" xml:space="preserve"><value>일반 레이블</value></data>
+  <data name="Remove last" xml:space="preserve"><value>마지막 항목 제거</value></data>
+  <data name="RepeatButton" xml:space="preserve"><value>반복 버튼</value></data>
+  <data name="Reverse" xml:space="preserve"><value>역순</value></data>
+  <data name="Review and confirm your details." xml:space="preserve"><value>정보를 검토하고 확인하세요.</value></data>
+  <data name="Right" xml:space="preserve"><value>오른쪽</value></data>
+  <data name="Right drawer" xml:space="preserve"><value>오른쪽 서랍</value></data>
+  <data name="Right-click any control to see its ContextMenu" xml:space="preserve"><value>컨트롤을 마우스 오른쪽 버튼으로 클릭하여 메뉴를 확인하세요</value></data>
+  <data name="Right-click me for ContextMenu" xml:space="preserve"><value>마우스 오른쪽 버튼으로 클릭하여 메뉴 열기</value></data>
+  <data name="Role" xml:space="preserve"><value>역할</value></data>
+  <data name="Root" xml:space="preserve"><value>루트</value></data>
+  <data name="Round" xml:space="preserve"><value>둥근 모서리</value></data>
+  <data name="Save" xml:space="preserve"><value>저장</value></data>
+  <data name="Search..." xml:space="preserve"><value>검색…</value></data>
+  <data name="Segmented" xml:space="preserve"><value>분할 선택기</value></data>
+  <data name="Select All" xml:space="preserve"><value>모두선택</value></data>
+  <data name="Select team members" xml:space="preserve"><value>팀 구성원 선택</value></data>
+  <data name="Select users" xml:space="preserve"><value>사용자 선택</value></data>
+  <data name="Settings" xml:space="preserve"><value>설정</value></data>
+  <data name="Simple" xml:space="preserve"><value>간단히</value></data>
+  <data name="Slide {0}" xml:space="preserve"><value>슬라이드 {0}</value></data>
+  <data name="Slider" xml:space="preserve"><value>슬라이더</value></data>
+  <data name="Solve initial network problems" xml:space="preserve"><value>초기 네트워크 문제 해결</value></data>
+  <data name="SplitButton" xml:space="preserve"><value>분할 버튼</value></data>
+  <data name="SplitView" xml:space="preserve"><value>분할 보기</value></data>
+  <data name="stars" xml:space="preserve"><value>스타</value></data>
+  <data name="Start" xml:space="preserve"><value>시작</value></data>
+  <data name="Step" xml:space="preserve"><value>단계 표시줄</value></data>
+  <data name="Step {0}" xml:space="preserve"><value>단계 {0}</value></data>
+  <data name="Success" xml:space="preserve"><value>성공</value></data>
+  <data name="SVG 与图片（内容直接传入控件，无需专用图片属性）" xml:space="preserve"><value>SVG 및 이미지 (전용 이미지 속성 없이 내용을 직접 전달)</value></data>
+  <data name="SwitchButton" xml:space="preserve"><value>스위치 버튼</value></data>
+  <data name="TabControl" xml:space="preserve"><value>탭 컨트롤</value></data>
+  <data name="Tag mode" xml:space="preserve"><value>태그 모드</value></data>
+  <data name="Tags" xml:space="preserve"><value>태그</value></data>
+  <data name="Technical testing" xml:space="preserve"><value>기술 테스트</value></data>
+  <data name="Test" xml:space="preserve"><value>테스트</value></data>
+  <data name="TextBox &amp; PasswordBox" xml:space="preserve"><value>텍스트 및 비밀번호 상자</value></data>
+  <data name="This is the content of the GroupBox." xml:space="preserve"><value>그룹 상자의 내용입니다.</value></data>
+  <data name="Timeline" xml:space="preserve"><value>타임라인</value></data>
+  <data name="Toast" xml:space="preserve"><value>토스트 알림</value></data>
+  <data name="Toggle Off" xml:space="preserve"><value>끄기</value></data>
+  <data name="Toggle On" xml:space="preserve"><value>켜기</value></data>
+  <data name="Toggle Pane" xml:space="preserve"><value>창 전환</value></data>
+  <data name="ToggleButton" xml:space="preserve"><value>토글 버튼</value></data>
+  <data name="Top" xml:space="preserve"><value>위쪽</value></data>
+  <data name="Top drawer" xml:space="preserve"><value>위쪽 서랍</value></data>
+  <data name="TreeView" xml:space="preserve"><value>트리 보기</value></data>
+  <data name="version" xml:space="preserve"><value>버전</value></data>
+  <data name="Vertical" xml:space="preserve"><value>세로</value></data>
+  <data name="Vertical / Start" xml:space="preserve"><value>세로 / 시작</value></data>
+  <data name="Vertical splitter - resize columns" xml:space="preserve"><value>세로 분할기 - 열 크기 조정</value></data>
+  <data name="Warning" xml:space="preserve"><value>경고</value></data>
+  <data name="Week" xml:space="preserve"><value>주</value></data>
+  <data name="Window 示例" xml:space="preserve"><value>창 예제</value></data>
+  <data name="XAML content" xml:space="preserve"><value>XAML 내용</value></data>
+  <data name="YesNoCancel" xml:space="preserve"><value>예 / 아니요 / 취소</value></data>
+  <data name="4-digit verification" xml:space="preserve"><value>4자리 인증 코드</value></data>
+  <data name="6-digit code with custom sizing" xml:space="preserve"><value>사용자 지정 크기의 6자리 코드</value></data>
+  <data name="安装 NuGet 包后，在 App.axaml 中引入 wd:Resources；从左侧菜单浏览控件和示例源码。" xml:space="preserve"><value>NuGet 패키지를 설치하고 App.axaml에 wd:Resources를 추가하세요. 왼쪽 메뉴에서 컨트롤과 예제 소스를 살펴보세요.</value></data>
+  <data name="标题栏操作" xml:space="preserve"><value>제목 표시줄 동작</value></data>
+  <data name="测试四个方向的抽屉；点击遮罩区域关闭。" xml:space="preserve"><value>네 방향의 서랍을 테스트하세요. 오버레이를 클릭하면 닫힙니다.</value></data>
+  <data name="抽屉从底部滑出，点击遮罩区关闭。" xml:space="preserve"><value>서랍이 아래에서 나옵니다. 오버레이를 클릭하면 닫힙니다.</value></data>
+  <data name="抽屉从顶部滑出，点击遮罩区关闭。" xml:space="preserve"><value>서랍이 위에서 나옵니다. 오버레이를 클릭하면 닫힙니다.</value></data>
+  <data name="抽屉从右侧滑出，点击遮罩区关闭。" xml:space="preserve"><value>서랍이 오른쪽에서 나옵니다. 오버레이를 클릭하면 닫힙니다.</value></data>
+  <data name="抽屉从左侧滑出，点击遮罩区关闭。" xml:space="preserve"><value>서랍이 왼쪽에서 나옵니다. 오버레이를 클릭하면 닫힙니다.</value></data>
+  <data name="窗口内容随应用主题变化，可在主窗口切换明暗主题。" xml:space="preserve"><value>창 내용은 앱 테마를 따릅니다. 기본 창에서 밝은 테마와 어두운 테마를 전환하세요.</value></data>
+  <data name="代码仓库" xml:space="preserve"><value>코드 저장소</value></data>
+  <data name="点击标签，在浏览器中打开项目。" xml:space="preserve"><value>태그를 클릭하여 브라우저에서 프로젝트를 여세요.</value></data>
+  <data name="点击色块弹出调色板，在底部下拉框选择 RGB / HSL / HEX 输入格式。" xml:space="preserve"><value>색상 견본을 클릭하여 팔레트를 열고 아래 드롭다운에서 RGB / HSL / HEX 형식을 선택하세요.</value></data>
+  <data name="丰富的控件主题与实用组件，让桌面应用开发更简单。" xml:space="preserve"><value>다양한 컨트롤 테마와 실용적인 구성 요소로 데스크톱 개발을 간편하게 만드세요.</value></data>
+  <data name="个性化" xml:space="preserve"><value>개인 설정</value></data>
+  <data name="关闭窗口" xml:space="preserve"><value>창 닫기</value></data>
+  <data name="关注公众号" xml:space="preserve"><value>WeChat 팔로우</value></data>
+  <data name="欢迎体验 WPFDevelopers 的 WPF 版本，为 Windows 桌面应用提供丰富的控件与实用示例。" xml:space="preserve"><value>풍부한 Windows 데스크톱 컨트롤과 실용적인 예제를 제공하는 WPFDevelopers의 WPF 버전을 사용해 보세요.</value></data>
+  <data name="绘制图案0→ 4 → 2 → 6 解锁。" xml:space="preserve"><value>0 → 4 → 2 → 6 패턴을 그려 잠금을 해제하세요.</value></data>
+  <data name="加载中" xml:space="preserve"><value>불러오는 중</value></data>
+  <data name="开源、跨平台的 Avalonia UI 组件库" xml:space="preserve"><value>오픈 소스 크로스 플랫폼 Avalonia UI 구성 요소 라이브러리</value></data>
+  <data name="快速开始" xml:space="preserve"><value>빠른 시작</value></data>
+  <data name="明暗主题（与应用实际主题同步，选中表示深色）" xml:space="preserve"><value>테마 (앱 테마와 동기화, 선택 시 어두운 테마)</value></data>
+  <data name="内嵌调色板（与上方触发器同步）" xml:space="preserve"><value>인라인 팔레트 (위 트리거와 동기화)</value></data>
+  <data name="取消" xml:space="preserve"><value>취소</value></data>
+  <data name="确定" xml:space="preserve"><value>확인</value></data>
+  <data name="收藏" xml:space="preserve"><value>즐겨찾기</value></data>
+  <data name="刷新统计" xml:space="preserve"><value>통계 새로 고침</value></data>
+  <data name="图标与组合内容" xml:space="preserve"><value>아이콘 및 복합 내용</value></data>
+  <data name="微信扫码关注" xml:space="preserve"><value>WeChat으로 스캔하여 팔로우</value></data>
+  <data name="微信扫一扫，关注 WPFDevelopers，获取项目动态与开发分享。" xml:space="preserve"><value>WeChat으로 스캔하여 WPFDevelopers를 팔로우하고 프로젝트 소식과 개발 팁을 받아보세요.</value></data>
+  <data name="项目概览" xml:space="preserve"><value>프로젝트 개요</value></data>
+  <data name="也在使用 WPF？" xml:space="preserve"><value>WPF도 사용하시나요?</value></data>
+  <data name="已收藏" xml:space="preserve"><value>즐겨찾기에 추가됨</value></data>
+  <data name="这是独立的 WD Window。" xml:space="preserve"><value>독립적인 WD 창입니다.</value></data>
+  <data name="主题色" xml:space="preserve"><value>테마 색상</value></data>
+  <data name="自定义标题栏 · 拖动此处移动窗口" xml:space="preserve"><value>사용자 지정 제목 표시줄 · 여기를 끌어 창 이동</value></data>
+  <data name="This is an information message." xml:space="preserve"><value>안내 메시지입니다.</value></data>
+  <data name="Information" xml:space="preserve"><value>안내</value></data>
+  <data name="This is a warning message." xml:space="preserve"><value>경고 메시지입니다.</value></data>
+  <data name="An error has occurred." xml:space="preserve"><value>오류가 발생했습니다.</value></data>
+  <data name="Are you sure?" xml:space="preserve"><value>계속하시겠습니까?</value></data>
+  <data name="Do you want to save changes?" xml:space="preserve"><value>변경 내용을 저장하시겠습니까?</value></data>
+  <data name="Confirm" xml:space="preserve"><value>확인</value></data>
+  <data name="Result: {0}" xml:space="preserve"><value>결과: {0}</value></data>
+  <data name="Yes" xml:space="preserve"><value>네</value></data>
+  <data name="No" xml:space="preserve"><value>아니오</value></data>
+  <data name="Cancel" xml:space="preserve"><value>취소</value></data>
+  <data name="This is an info toast message." xml:space="preserve"><value>안내 토스트 메시지입니다.</value></data>
+  <data name="Operation completed successfully!" xml:space="preserve"><value>작업이 완료되었습니다!</value></data>
+  <data name="Warning: please check your input." xml:space="preserve"><value>경고: 입력 내용을 확인하세요.</value></data>
+  <data name="An error occurred. Please try again." xml:space="preserve"><value>오류가 발생했습니다. 다시 시도하세요.</value></data>
+  <data name="Pattern accepted." xml:space="preserve"><value>패턴 인증에 성공했습니다.</value></data>
+  <data name="Pattern rejected. Try again." xml:space="preserve"><value>패턴이 틀렸습니다. 다시 시도하세요.</value></data>
+  <data name="Command: clicked {0}" xml:space="preserve"><value>명령: {0} 클릭</value></data>
+  <data name="Event: clicked slide {0}" xml:space="preserve"><value>이벤트: 슬라이드 {0} 클릭</value></data>
+  <data name="Code accepted." xml:space="preserve"><value>인증 코드가 올바릅니다.</value></data>
+  <data name="Code rejected. Try 1234 after the fields reset." xml:space="preserve"><value>잘못된 코드입니다. 입력란이 초기화되면 1234를 입력하세요.</value></data>
+  <data name="Completed code: {0}" xml:space="preserve"><value>입력한 코드: {0}</value></data>
+  <data name="Save as PDF" xml:space="preserve"><value>PDF로 저장</value></data>
+  <data name="Save as Word" xml:space="preserve"><value>Word로 저장</value></data>
+  <data name="Save as Excel" xml:space="preserve"><value>Excel로 저장</value></data>
+  <data name="Save as Image" xml:space="preserve"><value>이미지로 저장</value></data>
+  <data name="Main button clicked: {0}" xml:space="preserve"><value>기본 버튼 클릭: {0}</value></data>
+  <data name="Selection changed: {0} -&gt; {1}" xml:space="preserve"><value>선택 변경: {0} → {1}</value></data>
+  <data name="Process event {0}" xml:space="preserve"><value>이벤트 {0} 처리</value></data>
+  <data name="Current page: {0}, page size: {1}" xml:space="preserve"><value>현재 페이지: {0}, 페이지 크기: {1}</value></data>
+  <data name="User {0}" xml:space="preserve"><value>사용자 {0}</value></data>
+  <data name="Design" xml:space="preserve"><value>디자인</value></data>
+  <data name="Engineering" xml:space="preserve"><value>엔지니어링</value></data>
+  <data name="Marketing" xml:space="preserve"><value>마케팅</value></data>
+  <data name="Support" xml:space="preserve"><value>지원</value></data>
+  <data name="Admin" xml:space="preserve"><value>관리자</value></data>
+  <data name="Editor" xml:space="preserve"><value>편집자</value></data>
+  <data name="Reviewer" xml:space="preserve"><value>검토자</value></data>
+  <data name="Viewer" xml:space="preserve"><value>열람자</value></data>
+  <data name="默认主题色" xml:space="preserve"><value>기본 테마 색상</value></data>
+  <data name="玫瑰红" xml:space="preserve"><value>장미색</value></data>
+  <data name="薰衣草紫" xml:space="preserve"><value>라벤더색</value></data>
+  <data name="珊瑚橙" xml:space="preserve"><value>산호색</value></data>
+  <data name="草绿色" xml:space="preserve"><value>풀색</value></data>
+  <data name="樱花粉" xml:space="preserve"><value>벚꽃색</value></data>
+  <data name="深色主题" xml:space="preserve"><value>어두운 테마</value></data>
+  <data name="正在读取 GitHub Star 和 NuGet 累计下载量…" xml:space="preserve"><value>GitHub 스타와 NuGet 총 다운로드 수를 불러오는 중…</value></data>
+  <data name="更新于 {0} · 下载量为 NuGet 所有版本累计下载量" xml:space="preserve"><value>{0} 업데이트 · 모든 NuGet 버전의 총 다운로드 수</value></data>
+  <data name="加载失败" xml:space="preserve"><value>불러오기 실패</value></data>
+  <data name="{0} 统计加载失败：{1}。请点击“刷新统计”重试。" xml:space="preserve"><value>{0} 통계를 불러오지 못했습니다: {1}. "통계 새로 고침"을 클릭하여 다시 시도하세요.</value></data>
+  <data name="无法打开浏览器，请手动访问：{0}" xml:space="preserve"><value>브라우저를 열 수 없습니다. 다음 주소를 방문하세요: {0}</value></data>
+  <data name="Window · 模态窗口" xml:space="preserve"><value>Window · 모달 창</value></data>
+  <data name="Window · {0}" xml:space="preserve"><value>Window · {0}</value></data>
+  <data name="点击确定或取消，将结果返回示例页面。" xml:space="preserve"><value>확인 또는 취소를 클릭하여 예제 페이지에 결과를 반환하세요.</value></data>
+  <data name="已点击 TitleBarLayout 中的按钮。" xml:space="preserve"><value>TitleBarLayout의 버튼을 클릭했습니다.</value></data>
+  <data name="Minimize" xml:space="preserve"><value>최소화</value></data>
+  <data name="Maximize or restore" xml:space="preserve"><value>최대화 또는 복원</value></data>
+  <data name="SVG 内容切换" xml:space="preserve"><value>SVG 내용 전환</value></data>
+  <data name="图片内容切换" xml:space="preserve"><value>이미지 내용 전환</value></data>
+  <data name="WPFDevelopers Logo" xml:space="preserve"><value>WPFDevelopers 로고</value></data>
+  <data name="WPFDevelopers 微信公众号二维码" xml:space="preserve"><value>WPFDevelopers WeChat QR 코드</value></data>
+  <data name="打开 {0} 仓库" xml:space="preserve"><value>{0} 저장소 열기</value></data>
+  <data name="打开 WPF 版本 {0} 仓库" xml:space="preserve"><value>WPF 버전 {0} 저장소 열기</value></data>
+  <data name="打开 NuGet 包" xml:space="preserve"><value>NuGet 패키지 열기</value></data>
+  <data name="Inputs" xml:space="preserve"><value>입력 상자</value></data>
+  <data name="DateTime" xml:space="preserve"><value>날짜 및 시간</value></data>
+  <data name="LabelSeparator" xml:space="preserve"><value>레이블 및 구분선</value></data>
+  <data name="Window" xml:space="preserve"><value>창</value></data>
+  <data name="NuGet 未返回 WPFDevelopers.Avalonia 包统计" xml:space="preserve"><value>NuGet에서 WPFDevelopers.Avalonia 통계를 반환하지 않았습니다</value></data>
+  <data name="统计响应缺少有效的 {0}" xml:space="preserve"><value>통계 응답에 유효한 {0}이(가) 없습니다</value></data>
+</root>

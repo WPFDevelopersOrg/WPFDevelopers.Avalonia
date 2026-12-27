@@ -54,7 +54,12 @@
         </Style>
         <Style Selector="^:selected">
             <Style Selector="^ /template/ Border#border">
-                <Setter Property="Background" Value="{DynamicResource WD.PrimaryMouseOverBrush}" />
+                <Setter Property="Background" Value="{DynamicResource WD.BaseBrush}" />
+            </Style>
+        </Style>
+        <Style Selector="^:selected:pointerover">
+            <Style Selector="^ /template/ Border#border">
+                <Setter Property="Background" Value="{DynamicResource WD.BaseSelectedMoveBrush}" />
             </Style>
         </Style>
     </ControlTheme>

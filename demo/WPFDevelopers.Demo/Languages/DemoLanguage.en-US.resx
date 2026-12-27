@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="MainWindowTitle" xml:space="preserve"><value>WPFDevelopers Demo</value></data>
+  <data name="SearchControl" xml:space="preserve"><value>Search Control</value></data>
+  <data name="Home" xml:space="preserve"><value>Home</value></data>
+  <data name="Custom" xml:space="preserve"><value>Custom</value></data>
+  <data name="Basic" xml:space="preserve"><value>Basic</value></data>
+  <data name="Language" xml:space="preserve"><value>Language</value></data>
+  <data name="Close" xml:space="preserve"><value>Close</value></data>
+  <data name="ViewSource" xml:space="preserve"><value>View source</value></data>
+  <data name="SourceCodeTitle" xml:space="preserve"><value>{0} sample source</value></data>
+  <data name="ExitCaption" xml:space="preserve"><value>Exit</value></data>
+  <data name="TrayShow" xml:space="preserve"><value>Show</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Exit</value></data>
+  <data name="ExitConfirmation" xml:space="preserve"><value>Are you sure you want to exit?</value></data>
+  <data name="WindowDemoTitle" xml:space="preserve"><value>Window</value></data>
+  <data name="WindowDemoDescription" xml:space="preserve"><value>Windows uses the WD title bar; other platforms fall back to the native window. Open a window to test dragging, resizing, window buttons, and the title-bar theme menu.</value></data>
+  <data name="WindowNormalTitle" xml:space="preserve"><value>Normal · standard title bar</value></data>
+  <data name="WindowNormalDescription" xml:space="preserve"><value>TitleBarMode=Normal uses the default height and standard window buttons. Its theme menu can follow the system or choose light or dark mode.</value></data>
+  <data name="OpenNormalWindow" xml:space="preserve"><value>Open normal window</value></data>
+  <data name="WindowHighTitle" xml:space="preserve"><value>High · title bar toolbar</value></data>
+  <data name="WindowHighDescription" xml:space="preserve"><value>TitleBarMode=High adds interactive content between the title and window buttons through TitleBarLayout, along with the theme menu.</value></data>
+  <data name="OpenHighWindow" xml:space="preserve"><value>Open high title bar window</value></data>
+  <data name="WindowCustomTitle" xml:space="preserve"><value>None · custom title bar</value></data>
+  <data name="WindowCustomDescription" xml:space="preserve"><value>TitleBarMode=None customizes the title bar with TitleBar and TitleHeight, including a drag area and minimize, maximize, and close actions.</value></data>
+  <data name="OpenCustomWindow" xml:space="preserve"><value>Open custom title bar window</value></data>
+  <data name="WindowDialogTitle" xml:space="preserve"><value>ShowDialog · modal window</value></data>
+  <data name="WindowDialogDescription" xml:space="preserve"><value>Uses CenterOwner and CanResize=False; ShowDialog&lt;bool&gt; awaits the confirm or cancel result.</value></data>
+  <data name="OpenDialog" xml:space="preserve"><value>Open modal window</value></data>
+  <data name="DialogNotOpened" xml:space="preserve"><value>The modal window has not been opened.</value></data>
+  <data name="DialogConfirmed" xml:space="preserve"><value>Result: Confirmed (True)</value></data>
+  <data name="DialogCancelled" xml:space="preserve"><value>Result: Cancelled or closed (False)</value></data>
+  <data name="About" xml:space="preserve"><value>About</value></data>
+  <data name="About this application" xml:space="preserve"><value>About this application</value></data>
+  <data name="Account" xml:space="preserve"><value>Account</value></data>
+  <data name="Active" xml:space="preserve"><value>Active</value></data>
+  <data name="Activity" xml:space="preserve"><value>Activity</value></data>
+  <data name="Add" xml:space="preserve"><value>Add</value></data>
+  <data name="Advanced" xml:space="preserve"><value>Advanced</value></data>
+  <data name="Advanced settings content" xml:space="preserve"><value>Advanced settings content</value></data>
+  <data name="After separator" xml:space="preserve"><value>After separator</value></data>
+  <data name="Age" xml:space="preserve"><value>Age</value></data>
+  <data name="Alternate" xml:space="preserve"><value>Alternate</value></data>
+  <data name="AutoCompleteBox" xml:space="preserve"><value>AutoCompleteBox</value></data>
+  <data name="Badge" xml:space="preserve"><value>Badge</value></data>
+  <data name="Bottom" xml:space="preserve"><value>Bottom</value></data>
+  <data name="Bottom drawer" xml:space="preserve"><value>Bottom drawer</value></data>
+  <data name="Buttons" xml:space="preserve"><value>Buttons</value></data>
+  <data name="Carousel" xml:space="preserve"><value>Carousel</value></data>
+  <data name="CheckBox" xml:space="preserve"><value>CheckBox</value></data>
+  <data name="CheckBox (checked)" xml:space="preserve"><value>CheckBox (checked)</value></data>
+  <data name="CheckBox (indeterminate)" xml:space="preserve"><value>CheckBox (indeterminate)</value></data>
+  <data name="CheckBox (unchecked)" xml:space="preserve"><value>CheckBox (unchecked)</value></data>
+  <data name="Child {0}" xml:space="preserve"><value>Child {0}</value></data>
+  <data name="Choose an action to see the event result." xml:space="preserve"><value>Choose an action to see the event result.</value></data>
+  <data name="Clear" xml:space="preserve"><value>Clear</value></data>
+  <data name="Clear codes" xml:space="preserve"><value>Clear codes</value></data>
+  <data name="Clear password" xml:space="preserve"><value>Clear password</value></data>
+  <data name="Clear text" xml:space="preserve"><value>Clear text</value></data>
+  <data name="Click the main button to execute, or choose an action from the dropdown." xml:space="preserve"><value>Click the main button to execute, or choose an action from the dropdown.</value></data>
+  <data name="ColorPicker" xml:space="preserve"><value>ColorPicker</value></data>
+  <data name="ComboBox" xml:space="preserve"><value>ComboBox</value></data>
+  <data name="Compact" xml:space="preserve"><value>Compact</value></data>
+  <data name="Complete pending" xml:space="preserve"><value>Complete pending</value></data>
+  <data name="Confirmation" xml:space="preserve"><value>Confirmation</value></data>
+  <data name="ContextMenu" xml:space="preserve"><value>ContextMenu</value></data>
+  <data name="Copy" xml:space="preserve"><value>Copy</value></data>
+  <data name="Create" xml:space="preserve"><value>Create</value></data>
+  <data name="Create a service site" xml:space="preserve"><value>Create a service site</value></data>
+  <data name="Create your account and sign in." xml:space="preserve"><value>Create your account and sign in.</value></data>
+  <data name="Cut" xml:space="preserve"><value>Cut</value></data>
+  <data name="Danger" xml:space="preserve"><value>Danger</value></data>
+  <data name="Data-bound images" xml:space="preserve"><value>Data-bound images</value></data>
+  <data name="DataGrid" xml:space="preserve"><value>DataGrid</value></data>
+  <data name="DataGrid pagination (page size and quick jump are enabled)" xml:space="preserve"><value>DataGrid pagination (page size and quick jump are enabled)</value></data>
+  <data name="Date &amp; Time" xml:space="preserve"><value>Date &amp; Time</value></data>
+  <data name="Day" xml:space="preserve"><value>Day</value></data>
+  <data name="Default" xml:space="preserve"><value>Default</value></data>
+  <data name="Default Tag" xml:space="preserve"><value>Default Tag</value></data>
+  <data name="Default variants" xml:space="preserve"><value>Default variants</value></data>
+  <data name="Department" xml:space="preserve"><value>Department</value></data>
+  <data name="Deploy" xml:space="preserve"><value>Deploy</value></data>
+  <data name="Develop" xml:space="preserve"><value>Develop</value></data>
+  <data name="Dot Badge" xml:space="preserve"><value>Dot Badge</value></data>
+  <data name="downloads" xml:space="preserve"><value>downloads</value></data>
+  <data name="Dialog" xml:space="preserve"><value>Dialog</value></data>
+  <data name="Drawer" xml:space="preserve"><value>Drawer</value></data>
+  <data name="Dynamic items / Mode / Reverse" xml:space="preserve"><value>Dynamic items / Mode / Reverse</value></data>
+  <data name="Edit" xml:space="preserve"><value>Edit</value></data>
+  <data name="End" xml:space="preserve"><value>End</value></data>
+  <data name="Enter 1234 to succeed. An incorrect code is cleared after 1.5 seconds." xml:space="preserve"><value>Enter 1234 to succeed. An incorrect code is cleared after 1.5 seconds.</value></data>
+  <data name="Enter password here..." xml:space="preserve"><value>Enter password here...</value></data>
+  <data name="Enter text here..." xml:space="preserve"><value>Enter text here...</value></data>
+  <data name="Error" xml:space="preserve"><value>Error</value></data>
+  <data name="Exit" xml:space="preserve"><value>Exit</value></data>
+  <data name="Expander" xml:space="preserve"><value>Expander</value></data>
+  <data name="Expander1" xml:space="preserve"><value>Expander1</value></data>
+  <data name="File" xml:space="preserve"><value>File</value></data>
+  <data name="Fill in your personal information." xml:space="preserve"><value>Fill in your personal information.</value></data>
+  <data name="Filled Danger" xml:space="preserve"><value>Filled Danger</value></data>
+  <data name="Filled Success" xml:space="preserve"><value>Filled Success</value></data>
+  <data name="Filled Warning" xml:space="preserve"><value>Filled Warning</value></data>
+  <data name="General" xml:space="preserve"><value>General</value></data>
+  <data name="General settings content" xml:space="preserve"><value>General settings content</value></data>
+  <data name="GestureUnlock" xml:space="preserve"><value>GestureUnlock</value></data>
+  <data name="GitHub stars" xml:space="preserve"><value>GitHub stars</value></data>
+  <data name="Grandchild {0}" xml:space="preserve"><value>Grandchild {0}</value></data>
+  <data name="GridSplitter" xml:space="preserve"><value>GridSplitter</value></data>
+  <data name="Group Title" xml:space="preserve"><value>Group Title</value></data>
+  <data name="GroupBox" xml:space="preserve"><value>GroupBox</value></data>
+  <data name="Header content" xml:space="preserve"><value>Header content</value></data>
+  <data name="Help" xml:space="preserve"><value>Help</value></data>
+  <data name="Horizontal" xml:space="preserve"><value>Horizontal</value></data>
+  <data name="Horizontal / Alternate / Labels" xml:space="preserve"><value>Horizontal / Alternate / Labels</value></data>
+  <data name="Horizontal splitter - resize rows" xml:space="preserve"><value>Horizontal splitter - resize rows</value></data>
+  <data name="HyperlinkButton" xml:space="preserve"><value>HyperlinkButton</value></data>
+  <data name="Icons" xml:space="preserve"><value>Icons</value></data>
+  <data name="ID" xml:space="preserve"><value>ID</value></data>
+  <data name="Info" xml:space="preserve"><value>Info</value></data>
+  <data name="Inline" xml:space="preserve"><value>Inline</value></data>
+  <data name="Inline label" xml:space="preserve"><value>Inline label</value></data>
+  <data name="Item Five" xml:space="preserve"><value>Item Five</value></data>
+  <data name="Item Four" xml:space="preserve"><value>Item Four</value></data>
+  <data name="Item One" xml:space="preserve"><value>Item One</value></data>
+  <data name="Item Six" xml:space="preserve"><value>Item Six</value></data>
+  <data name="Item Three" xml:space="preserve"><value>Item Three</value></data>
+  <data name="Item Two" xml:space="preserve"><value>Item Two</value></data>
+  <data name="Label &amp; Separator" xml:space="preserve"><value>Label &amp; Separator</value></data>
+  <data name="label colors" xml:space="preserve"><value>label colors</value></data>
+  <data name="Lable Loading" xml:space="preserve"><value>Label Loading</value></data>
+  <data name="Lable Mask" xml:space="preserve"><value>Label Mask</value></data>
+  <data name="Left" xml:space="preserve"><value>Left</value></data>
+  <data name="Left drawer" xml:space="preserve"><value>Left drawer</value></data>
+  <data name="license" xml:space="preserve"><value>license</value></data>
+  <data name="Light | Dark" xml:space="preserve"><value>Light | Dark</value></data>
+  <data name="ListBox" xml:space="preserve"><value>ListBox</value></data>
+  <data name="Loading" xml:space="preserve"><value>Loading</value></data>
+  <data name="Main Content" xml:space="preserve"><value>Main Content</value></data>
+  <data name="Mask" xml:space="preserve"><value>Mask</value></data>
+  <data name="Menu" xml:space="preserve"><value>Menu</value></data>
+  <data name="MessageBox" xml:space="preserve"><value>MessageBox</value></data>
+  <data name="Messages" xml:space="preserve"><value>Messages</value></data>
+  <data name="Month" xml:space="preserve"><value>Month</value></data>
+  <data name="Multi-column ItemTemplate" xml:space="preserve"><value>Multi-column ItemTemplate</value></data>
+  <data name="Multiline content keeps the nodes aligned." xml:space="preserve"><value>Multiline content keeps the nodes aligned.</value></data>
+  <data name="MultiSelectComboBox" xml:space="preserve"><value>MultiSelectComboBox</value></data>
+  <data name="Name" xml:space="preserve"><value>Name</value></data>
+  <data name="Email" xml:space="preserve"><value>Email</value></data>
+  <data name="Invalid email address." xml:space="preserve"><value>Invalid email address.</value></data>
+  <data name="Network problems being solved" xml:space="preserve"><value>Network problems being solved</value></data>
+  <data name="New" xml:space="preserve"><value>New</value></data>
+  <data name="Next" xml:space="preserve"><value>Next</value></data>
+  <data name="Non-closable" xml:space="preserve"><value>Non-closable</value></data>
+  <data name="Normal" xml:space="preserve"><value>Normal</value></data>
+  <data name="Notifications" xml:space="preserve"><value>Notifications</value></data>
+  <data name="NuGet downloads" xml:space="preserve"><value>NuGet downloads</value></data>
+  <data name="NumericUpDown" xml:space="preserve"><value>NumericUpDown</value></data>
+  <data name="Only digits are accepted. Use Ctrl+V to paste a code, arrow keys to navigate, and Backspace to delete." xml:space="preserve"><value>Only digits are accepted. Use Ctrl+V to paste a code, arrow keys to navigate, and Backspace to delete.</value></data>
+  <data name="Open" xml:space="preserve"><value>Open</value></data>
+  <data name="Open bottom drawer" xml:space="preserve"><value>Open bottom drawer</value></data>
+  <data name="Open left drawer" xml:space="preserve"><value>Open left drawer</value></data>
+  <data name="Open right drawer" xml:space="preserve"><value>Open right drawer</value></data>
+  <data name="Open top drawer" xml:space="preserve"><value>Open top drawer</value></data>
+  <data name="Option {0}" xml:space="preserve"><value>Option {0}</value></data>
+  <data name="OtpBox" xml:space="preserve"><value>OtpBox</value></data>
+  <data name="Overlay" xml:space="preserve"><value>Overlay</value></data>
+  <data name="Overview" xml:space="preserve"><value>Overview</value></data>
+  <data name="Pagination" xml:space="preserve"><value>Pagination</value></data>
+  <data name="Pane" xml:space="preserve"><value>Pane</value></data>
+  <data name="Paste" xml:space="preserve"><value>Paste</value></data>
+  <data name="Previous" xml:space="preserve"><value>Previous</value></data>
+  <data name="Primary" xml:space="preserve"><value>Primary</value></data>
+  <data name="Primary Label" xml:space="preserve"><value>Primary Label</value></data>
+  <data name="Primary variants" xml:space="preserve"><value>Primary variants</value></data>
+  <data name="Profile" xml:space="preserve"><value>Profile</value></data>
+  <data name="Progress" xml:space="preserve"><value>Progress</value></data>
+  <data name="Question" xml:space="preserve"><value>Question</value></data>
+  <data name="RadioButton" xml:space="preserve"><value>RadioButton</value></data>
+  <data name="README Badge（徽章）" xml:space="preserve"><value>README Badges</value></data>
+  <data name="Regular label" xml:space="preserve"><value>Regular label</value></data>
+  <data name="Remove last" xml:space="preserve"><value>Remove last</value></data>
+  <data name="RepeatButton" xml:space="preserve"><value>RepeatButton</value></data>
+  <data name="Reverse" xml:space="preserve"><value>Reverse</value></data>
+  <data name="Review and confirm your details." xml:space="preserve"><value>Review and confirm your details.</value></data>
+  <data name="Right" xml:space="preserve"><value>Right</value></data>
+  <data name="Right drawer" xml:space="preserve"><value>Right drawer</value></data>
+  <data name="Right-click any control to see its ContextMenu" xml:space="preserve"><value>Right-click any control to see its ContextMenu</value></data>
+  <data name="Right-click me for ContextMenu" xml:space="preserve"><value>Right-click me for ContextMenu</value></data>
+  <data name="Role" xml:space="preserve"><value>Role</value></data>
+  <data name="Root" xml:space="preserve"><value>Root</value></data>
+  <data name="Round" xml:space="preserve"><value>Round</value></data>
+  <data name="Save" xml:space="preserve"><value>Save</value></data>
+  <data name="Search..." xml:space="preserve"><value>Search...</value></data>
+  <data name="Segmented" xml:space="preserve"><value>Segmented</value></data>
+  <data name="Select All" xml:space="preserve"><value>Select All</value></data>
+  <data name="Select team members" xml:space="preserve"><value>Select team members</value></data>
+  <data name="Select users" xml:space="preserve"><value>Select users</value></data>
+  <data name="Settings" xml:space="preserve"><value>Settings</value></data>
+  <data name="Simple" xml:space="preserve"><value>Simple</value></data>
+  <data name="Slide {0}" xml:space="preserve"><value>Slide {0}</value></data>
+  <data name="Slider" xml:space="preserve"><value>Slider</value></data>
+  <data name="Solve initial network problems" xml:space="preserve"><value>Solve initial network problems</value></data>
+  <data name="SplitButton" xml:space="preserve"><value>SplitButton</value></data>
+  <data name="SplitView" xml:space="preserve"><value>SplitView</value></data>
+  <data name="stars" xml:space="preserve"><value>stars</value></data>
+  <data name="Start" xml:space="preserve"><value>Start</value></data>
+  <data name="Step" xml:space="preserve"><value>Step</value></data>
+  <data name="Step {0}" xml:space="preserve"><value>Step {0}</value></data>
+  <data name="Success" xml:space="preserve"><value>Success</value></data>
+  <data name="SVG 与图片（内容直接传入控件，无需专用图片属性）" xml:space="preserve"><value>SVG and images (pass content directly; no dedicated image property needed)</value></data>
+  <data name="SwitchButton" xml:space="preserve"><value>SwitchButton</value></data>
+  <data name="TabControl" xml:space="preserve"><value>TabControl</value></data>
+  <data name="Tag mode" xml:space="preserve"><value>Tag mode</value></data>
+  <data name="Tags" xml:space="preserve"><value>Tags</value></data>
+  <data name="Technical testing" xml:space="preserve"><value>Technical testing</value></data>
+  <data name="Test" xml:space="preserve"><value>Test</value></data>
+  <data name="TextBox &amp; PasswordBox" xml:space="preserve"><value>TextBox &amp; PasswordBox</value></data>
+  <data name="This is the content of the GroupBox." xml:space="preserve"><value>This is the content of the GroupBox.</value></data>
+  <data name="Timeline" xml:space="preserve"><value>Timeline</value></data>
+  <data name="Toast" xml:space="preserve"><value>Toast</value></data>
+  <data name="Toggle Off" xml:space="preserve"><value>Toggle Off</value></data>
+  <data name="Toggle On" xml:space="preserve"><value>Toggle On</value></data>
+  <data name="Toggle Pane" xml:space="preserve"><value>Toggle Pane</value></data>
+  <data name="ToggleButton" xml:space="preserve"><value>ToggleButton</value></data>
+  <data name="Top" xml:space="preserve"><value>Top</value></data>
+  <data name="Top drawer" xml:space="preserve"><value>Top drawer</value></data>
+  <data name="TreeView" xml:space="preserve"><value>TreeView</value></data>
+  <data name="version" xml:space="preserve"><value>version</value></data>
+  <data name="Vertical" xml:space="preserve"><value>Vertical</value></data>
+  <data name="Vertical / Start" xml:space="preserve"><value>Vertical / Start</value></data>
+  <data name="Vertical splitter - resize columns" xml:space="preserve"><value>Vertical splitter - resize columns</value></data>
+  <data name="Warning" xml:space="preserve"><value>Warning</value></data>
+  <data name="Week" xml:space="preserve"><value>Week</value></data>
+  <data name="Window 示例" xml:space="preserve"><value>Window sample</value></data>
+  <data name="XAML content" xml:space="preserve"><value>XAML content</value></data>
+  <data name="YesNoCancel" xml:space="preserve"><value>Yes / No / Cancel</value></data>
+  <data name="4-digit verification" xml:space="preserve"><value>4-digit verification</value></data>
+  <data name="6-digit code with custom sizing" xml:space="preserve"><value>6-digit code with custom sizing</value></data>
+  <data name="安装 NuGet 包后，在 App.axaml 中引入 wd:Resources；从左侧菜单浏览控件和示例源码。" xml:space="preserve"><value>Install the NuGet package and add wd:Resources to App.axaml. Browse controls and sample source from the menu on the left.</value></data>
+  <data name="标题栏操作" xml:space="preserve"><value>Title bar action</value></data>
+  <data name="测试四个方向的抽屉；点击遮罩区域关闭。" xml:space="preserve"><value>Try drawers in all four directions. Click the overlay to close.</value></data>
+  <data name="抽屉从底部滑出，点击遮罩区关闭。" xml:space="preserve"><value>The drawer slides in from the bottom. Click the overlay to close.</value></data>
+  <data name="抽屉从顶部滑出，点击遮罩区关闭。" xml:space="preserve"><value>The drawer slides in from the top. Click the overlay to close.</value></data>
+  <data name="抽屉从右侧滑出，点击遮罩区关闭。" xml:space="preserve"><value>The drawer slides in from the right. Click the overlay to close.</value></data>
+  <data name="抽屉从左侧滑出，点击遮罩区关闭。" xml:space="preserve"><value>The drawer slides in from the left. Click the overlay to close.</value></data>
+  <data name="窗口内容随应用主题变化，可在主窗口切换明暗主题。" xml:space="preserve"><value>Window content follows the application theme. Switch light or dark mode in the main window.</value></data>
+  <data name="代码仓库" xml:space="preserve"><value>Repositories</value></data>
+  <data name="点击标签，在浏览器中打开项目。" xml:space="preserve"><value>Click a tag to open the project in your browser.</value></data>
+  <data name="点击色块弹出调色板，在底部下拉框选择 RGB / HSL / HEX 输入格式。" xml:space="preserve"><value>Click a color swatch to open the palette. Choose RGB / HSL / HEX input from the dropdown at the bottom.</value></data>
+  <data name="丰富的控件主题与实用组件，让桌面应用开发更简单。" xml:space="preserve"><value>Rich control themes and practical components make desktop development easier.</value></data>
+  <data name="个性化" xml:space="preserve"><value>Personalization</value></data>
+  <data name="关闭窗口" xml:space="preserve"><value>Close window</value></data>
+  <data name="关注公众号" xml:space="preserve"><value>Follow on WeChat</value></data>
+  <data name="欢迎体验 WPFDevelopers 的 WPF 版本，为 Windows 桌面应用提供丰富的控件与实用示例。" xml:space="preserve"><value>Try the WPF edition of WPFDevelopers for rich controls and practical Windows desktop samples.</value></data>
+  <data name="绘制图案0→ 4 → 2 → 6 解锁。" xml:space="preserve"><value>Draw the pattern 0 → 4 → 2 → 6 to unlock.</value></data>
+  <data name="加载中" xml:space="preserve"><value>Loading</value></data>
+  <data name="开源、跨平台的 Avalonia UI 组件库" xml:space="preserve"><value>An open-source, cross-platform Avalonia UI component library</value></data>
+  <data name="快速开始" xml:space="preserve"><value>Quick start</value></data>
+  <data name="明暗主题（与应用实际主题同步，选中表示深色）" xml:space="preserve"><value>Theme (synchronized with the application; checked means dark)</value></data>
+  <data name="内嵌调色板（与上方触发器同步）" xml:space="preserve"><value>Inline palette (synchronized with the triggers above)</value></data>
+  <data name="取消" xml:space="preserve"><value>Cancel</value></data>
+  <data name="确定" xml:space="preserve"><value>OK</value></data>
+  <data name="收藏" xml:space="preserve"><value>Favorite</value></data>
+  <data name="刷新统计" xml:space="preserve"><value>Refresh statistics</value></data>
+  <data name="图标与组合内容" xml:space="preserve"><value>Icons and combined content</value></data>
+  <data name="微信扫码关注" xml:space="preserve"><value>Scan to follow on WeChat</value></data>
+  <data name="微信扫一扫，关注 WPFDevelopers，获取项目动态与开发分享。" xml:space="preserve"><value>Scan with WeChat to follow WPFDevelopers for project updates and development tips.</value></data>
+  <data name="项目概览" xml:space="preserve"><value>Project overview</value></data>
+  <data name="也在使用 WPF？" xml:space="preserve"><value>Also using WPF?</value></data>
+  <data name="已收藏" xml:space="preserve"><value>Favorited</value></data>
+  <data name="这是独立的 WD Window。" xml:space="preserve"><value>This is a standalone WD Window.</value></data>
+  <data name="主题色" xml:space="preserve"><value>Theme color</value></data>
+  <data name="自定义标题栏 · 拖动此处移动窗口" xml:space="preserve"><value>Custom title bar · Drag here to move the window</value></data>
+  <data name="This is an information message." xml:space="preserve"><value>This is an information message.</value></data>
+  <data name="Information" xml:space="preserve"><value>Information</value></data>
+  <data name="This is a warning message." xml:space="preserve"><value>This is a warning message.</value></data>
+  <data name="An error has occurred." xml:space="preserve"><value>An error has occurred.</value></data>
+  <data name="Are you sure?" xml:space="preserve"><value>Are you sure?</value></data>
+  <data name="Do you want to save changes?" xml:space="preserve"><value>Do you want to save changes?</value></data>
+  <data name="Confirm" xml:space="preserve"><value>Confirm</value></data>
+  <data name="Result: {0}" xml:space="preserve"><value>Result: {0}</value></data>
+  <data name="Yes" xml:space="preserve"><value>Yes</value></data>
+  <data name="No" xml:space="preserve"><value>No</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="This is an info toast message." xml:space="preserve"><value>This is an info toast message.</value></data>
+  <data name="Operation completed successfully!" xml:space="preserve"><value>Operation completed successfully!</value></data>
+  <data name="Warning: please check your input." xml:space="preserve"><value>Warning: please check your input.</value></data>
+  <data name="An error occurred. Please try again." xml:space="preserve"><value>An error occurred. Please try again.</value></data>
+  <data name="Pattern accepted." xml:space="preserve"><value>Pattern accepted.</value></data>
+  <data name="Pattern rejected. Try again." xml:space="preserve"><value>Pattern rejected. Try again.</value></data>
+  <data name="Command: clicked {0}" xml:space="preserve"><value>Command: clicked {0}</value></data>
+  <data name="Event: clicked slide {0}" xml:space="preserve"><value>Event: clicked slide {0}</value></data>
+  <data name="Code accepted." xml:space="preserve"><value>Code accepted.</value></data>
+  <data name="Code rejected. Try 1234 after the fields reset." xml:space="preserve"><value>Code rejected. Try 1234 after the fields reset.</value></data>
+  <data name="Completed code: {0}" xml:space="preserve"><value>Completed code: {0}</value></data>
+  <data name="Save as PDF" xml:space="preserve"><value>Save as PDF</value></data>
+  <data name="Save as Word" xml:space="preserve"><value>Save as Word</value></data>
+  <data name="Save as Excel" xml:space="preserve"><value>Save as Excel</value></data>
+  <data name="Save as Image" xml:space="preserve"><value>Save as Image</value></data>
+  <data name="Main button clicked: {0}" xml:space="preserve"><value>Main button clicked: {0}</value></data>
+  <data name="Selection changed: {0} -&gt; {1}" xml:space="preserve"><value>Selection changed: {0} -&gt; {1}</value></data>
+  <data name="Process event {0}" xml:space="preserve"><value>Process event {0}</value></data>
+  <data name="Current page: {0}, page size: {1}" xml:space="preserve"><value>Current page: {0}, page size: {1}</value></data>
+  <data name="User {0}" xml:space="preserve"><value>User {0}</value></data>
+  <data name="Design" xml:space="preserve"><value>Design</value></data>
+  <data name="Engineering" xml:space="preserve"><value>Engineering</value></data>
+  <data name="Marketing" xml:space="preserve"><value>Marketing</value></data>
+  <data name="Support" xml:space="preserve"><value>Support</value></data>
+  <data name="Admin" xml:space="preserve"><value>Admin</value></data>
+  <data name="Editor" xml:space="preserve"><value>Editor</value></data>
+  <data name="Reviewer" xml:space="preserve"><value>Reviewer</value></data>
+  <data name="Viewer" xml:space="preserve"><value>Viewer</value></data>
+  <data name="默认主题色" xml:space="preserve"><value>Default theme color</value></data>
+  <data name="玫瑰红" xml:space="preserve"><value>Rose red</value></data>
+  <data name="薰衣草紫" xml:space="preserve"><value>Lavender purple</value></data>
+  <data name="珊瑚橙" xml:space="preserve"><value>Coral orange</value></data>
+  <data name="草绿色" xml:space="preserve"><value>Grass green</value></data>
+  <data name="樱花粉" xml:space="preserve"><value>Cherry blossom pink</value></data>
+  <data name="深色主题" xml:space="preserve"><value>Dark theme</value></data>
+  <data name="正在读取 GitHub Star 和 NuGet 累计下载量…" xml:space="preserve"><value>Loading GitHub stars and total NuGet downloads…</value></data>
+  <data name="更新于 {0} · 下载量为 NuGet 所有版本累计下载量" xml:space="preserve"><value>Updated at {0} · Downloads include all NuGet versions</value></data>
+  <data name="加载失败" xml:space="preserve"><value>Failed to load</value></data>
+  <data name="{0} 统计加载失败：{1}。请点击“刷新统计”重试。" xml:space="preserve"><value>Failed to load {0} statistics: {1}. Click "Refresh statistics" to retry.</value></data>
+  <data name="无法打开浏览器，请手动访问：{0}" xml:space="preserve"><value>Unable to open the browser. Please visit: {0}</value></data>
+  <data name="Window · 模态窗口" xml:space="preserve"><value>Window · Modal dialog</value></data>
+  <data name="Window · {0}" xml:space="preserve"><value>Window · {0}</value></data>
+  <data name="点击确定或取消，将结果返回示例页面。" xml:space="preserve"><value>Click OK or Cancel to return the result to the sample page.</value></data>
+  <data name="已点击 TitleBarLayout 中的按钮。" xml:space="preserve"><value>The button in TitleBarLayout was clicked.</value></data>
+  <data name="Minimize" xml:space="preserve"><value>Minimize</value></data>
+  <data name="Maximize or restore" xml:space="preserve"><value>Maximize or restore</value></data>
+  <data name="SVG 内容切换" xml:space="preserve"><value>Toggle SVG content</value></data>
+  <data name="图片内容切换" xml:space="preserve"><value>Toggle image content</value></data>
+  <data name="WPFDevelopers Logo" xml:space="preserve"><value>WPFDevelopers Logo</value></data>
+  <data name="WPFDevelopers 微信公众号二维码" xml:space="preserve"><value>WPFDevelopers WeChat QR code</value></data>
+  <data name="打开 {0} 仓库" xml:space="preserve"><value>Open {0} repository</value></data>
+  <data name="打开 WPF 版本 {0} 仓库" xml:space="preserve"><value>Open WPF edition {0} repository</value></data>
+  <data name="打开 NuGet 包" xml:space="preserve"><value>Open NuGet package</value></data>
+  <data name="Inputs" xml:space="preserve"><value>Inputs</value></data>
+  <data name="DateTime" xml:space="preserve"><value>Date &amp; Time</value></data>
+  <data name="LabelSeparator" xml:space="preserve"><value>Label &amp; Separator</value></data>
+  <data name="Window" xml:space="preserve"><value>Window</value></data>
+  <data name="NuGet 未返回 WPFDevelopers.Avalonia 包统计" xml:space="preserve"><value>NuGet did not return statistics for WPFDevelopers.Avalonia</value></data>
+  <data name="统计响应缺少有效的 {0}" xml:space="preserve"><value>The statistics response is missing a valid {0}</value></data>
+</root>

@@ -215,10 +215,13 @@ xmlns:helpers="using:WPFDevelopers.Avalonia.Helpers">
             <Setter Property="Background" Value="{DynamicResource WD.BaseMoveBrush}" />
         </Style>
         <Style Selector="^:selected /template/ Border#BackgroundBorder">
-            <Setter Property="Background" Value="{DynamicResource WD.PrimaryMouseOverBrush}" />
+            <Setter Property="Background" Value="{DynamicResource WD.BaseBrush}" />
+        </Style>
+        <Style Selector="^:selected:pointerover /template/ Border#BackgroundBorder">
+            <Setter Property="Background" Value="{DynamicResource WD.BaseSelectedMoveBrush}" />
         </Style>
         <Style Selector="^:selected /template/ DataGridCellsPresenter > DataGridCell">
-            <Setter Property="Foreground" Value="White" />
+            <Setter Property="Foreground" Value="{DynamicResource WD.PrimaryTextBrush}" />
         </Style>
         <Style Selector="^:invalid /template/ Rectangle#InvalidVisualElement">
             <Setter Property="Opacity" Value="0.2" />

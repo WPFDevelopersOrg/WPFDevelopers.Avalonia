@@ -1,9 +1,11 @@
 ﻿using System;
 using System.ComponentModel;
+using System.Globalization;
 using System.Runtime.InteropServices;
 using Avalonia;
 using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Markup.Xaml;
+using WPFDevelopers.Avalonia;
 
 namespace WPFDevelopers.Demo
 {
@@ -11,6 +13,7 @@ namespace WPFDevelopers.Demo
     {
         public override void Initialize()
         {
+            LanguageManager.Instance.ChangeLanguage(CultureInfo.GetCultureInfo("en-US"));
             DemoLanguageManager.Instance.Initialize();
             AvaloniaXamlLoader.Load(this);
         }

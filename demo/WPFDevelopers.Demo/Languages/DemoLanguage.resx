@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MainWindowTitle" xml:space="preserve">
+    <value>WPFDevelopers 示例</value>
+  </data>
+  <data name="SearchControl" xml:space="preserve">
+    <value>搜索控件</value>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>首页</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>自定义</value>
+  </data>
+  <data name="Basic" xml:space="preserve">
+    <value>基础控件</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="ViewSource" xml:space="preserve">
+    <value>查看源码</value>
+  </data>
+  <data name="SourceCodeTitle" xml:space="preserve">
+    <value>{0} 示例源码</value>
+  </data>
+  <data name="ExitCaption" xml:space="preserve">
+    <value>退出</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve"><value>显示</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>退出</value></data>
+  <data name="ExitConfirmation" xml:space="preserve">
+    <value>确定要退出吗？</value>
+  </data>
+  <data name="WindowDemoTitle" xml:space="preserve">
+    <value>窗口</value>
+  </data>
+  <data name="WindowDemoDescription" xml:space="preserve">
+    <value>Windows 使用 WD 标题栏；其他平台回退为原生窗口。点击按钮打开实际窗口，可测试拖动、缩放、窗口按钮和标题栏主题菜单。</value>
+  </data>
+  <data name="WindowNormalTitle" xml:space="preserve">
+    <value>Normal · 普通标题栏</value>
+  </data>
+  <data name="WindowNormalDescription" xml:space="preserve">
+    <value>TitleBarMode=Normal，使用默认高度和标准窗口按钮；标题栏主题菜单支持跟随系统、浅色和深色模式。</value>
+  </data>
+  <data name="OpenNormalWindow" xml:space="preserve">
+    <value>打开普通窗口</value>
+  </data>
+  <data name="WindowHighTitle" xml:space="preserve">
+    <value>High · 标题栏工具区</value>
+  </data>
+  <data name="WindowHighDescription" xml:space="preserve">
+    <value>TitleBarMode=High，通过 TitleBarLayout 在标题与窗口按钮之间添加交互内容，同时提供主题菜单。</value>
+  </data>
+  <data name="OpenHighWindow" xml:space="preserve">
+    <value>打开高标题栏窗口</value>
+  </data>
+  <data name="WindowCustomTitle" xml:space="preserve">
+    <value>None · 自定义标题栏</value>
+  </data>
+  <data name="WindowCustomDescription" xml:space="preserve">
+    <value>TitleBarMode=None，通过 TitleBar 和 TitleHeight 自定义标题栏，并提供拖动区域及最小化、最大化、关闭操作。</value>
+  </data>
+  <data name="OpenCustomWindow" xml:space="preserve">
+    <value>打开自定义标题栏窗口</value>
+  </data>
+  <data name="WindowDialogTitle" xml:space="preserve">
+    <value>ShowDialog · 模态窗口</value>
+  </data>
+  <data name="WindowDialogDescription" xml:space="preserve">
+    <value>使用 CenterOwner 居中和 CanResize=False；通过 ShowDialog&lt;bool&gt; 等待确定或取消结果。</value>
+  </data>
+  <data name="OpenDialog" xml:space="preserve">
+    <value>打开模态窗口</value>
+  </data>
+  <data name="DialogNotOpened" xml:space="preserve">
+    <value>尚未打开模态窗口。</value>
+  </data>
+  <data name="DialogConfirmed" xml:space="preserve">
+    <value>返回结果：确定（True）</value>
+  </data>
+  <data name="DialogCancelled" xml:space="preserve">
+    <value>返回结果：取消或关闭（False）</value>
+  </data>
+  <data name="About" xml:space="preserve"><value>关于</value></data>
+  <data name="About this application" xml:space="preserve"><value>关于本应用</value></data>
+  <data name="Account" xml:space="preserve"><value>账户</value></data>
+  <data name="Active" xml:space="preserve"><value>启用</value></data>
+  <data name="Activity" xml:space="preserve"><value>动态</value></data>
+  <data name="Add" xml:space="preserve"><value>添加</value></data>
+  <data name="Advanced" xml:space="preserve"><value>高级</value></data>
+  <data name="Advanced settings content" xml:space="preserve"><value>高级设置内容</value></data>
+  <data name="After separator" xml:space="preserve"><value>分隔线之后</value></data>
+  <data name="Age" xml:space="preserve"><value>年龄</value></data>
+  <data name="Alternate" xml:space="preserve"><value>交替</value></data>
+  <data name="AutoCompleteBox" xml:space="preserve"><value>自动完成框</value></data>
+  <data name="Badge" xml:space="preserve"><value>徽章</value></data>
+  <data name="Bottom" xml:space="preserve"><value>底部</value></data>
+  <data name="Bottom drawer" xml:space="preserve"><value>底部抽屉</value></data>
+  <data name="Buttons" xml:space="preserve"><value>按钮</value></data>
+  <data name="Carousel" xml:space="preserve"><value>走马灯</value></data>
+  <data name="CheckBox" xml:space="preserve"><value>复选框</value></data>
+  <data name="CheckBox (checked)" xml:space="preserve"><value>复选框（选中）</value></data>
+  <data name="CheckBox (indeterminate)" xml:space="preserve"><value>复选框（不确定）</value></data>
+  <data name="CheckBox (unchecked)" xml:space="preserve"><value>复选框（未选中）</value></data>
+  <data name="Child {0}" xml:space="preserve"><value>子节点 {0}</value></data>
+  <data name="Choose an action to see the event result." xml:space="preserve"><value>选择操作以查看事件结果。</value></data>
+  <data name="Clear" xml:space="preserve"><value>清除</value></data>
+  <data name="Clear codes" xml:space="preserve"><value>清除验证码</value></data>
+  <data name="Clear password" xml:space="preserve"><value>清除密码</value></data>
+  <data name="Clear text" xml:space="preserve"><value>清除文本</value></data>
+  <data name="Click the main button to execute, or choose an action from the dropdown." xml:space="preserve"><value>点击主按钮执行，或从下拉菜单中选择操作。</value></data>
+  <data name="ColorPicker" xml:space="preserve"><value>颜色选择器</value></data>
+  <data name="ComboBox" xml:space="preserve"><value>下拉框</value></data>
+  <data name="Compact" xml:space="preserve"><value>紧凑</value></data>
+  <data name="Complete pending" xml:space="preserve"><value>完成待处理项</value></data>
+  <data name="Confirmation" xml:space="preserve"><value>确认</value></data>
+  <data name="ContextMenu" xml:space="preserve"><value>上下文菜单</value></data>
+  <data name="Copy" xml:space="preserve"><value>复制</value></data>
+  <data name="Create" xml:space="preserve"><value>创建</value></data>
+  <data name="Create a service site" xml:space="preserve"><value>创建服务站点</value></data>
+  <data name="Create your account and sign in." xml:space="preserve"><value>创建账户并登录。</value></data>
+  <data name="Cut" xml:space="preserve"><value>剪切</value></data>
+  <data name="Danger" xml:space="preserve"><value>危险</value></data>
+  <data name="Data-bound images" xml:space="preserve"><value>数据绑定图片</value></data>
+  <data name="DataGrid" xml:space="preserve"><value>数据表格</value></data>
+  <data name="DataGrid pagination (page size and quick jump are enabled)" xml:space="preserve"><value>表格分页（支持每页条数和快速跳转）</value></data>
+  <data name="Date &amp; Time" xml:space="preserve"><value>日期与时间</value></data>
+  <data name="Day" xml:space="preserve"><value>日</value></data>
+  <data name="Default" xml:space="preserve"><value>默认</value></data>
+  <data name="Default Tag" xml:space="preserve"><value>默认标签</value></data>
+  <data name="Default variants" xml:space="preserve"><value>默认样式</value></data>
+  <data name="Department" xml:space="preserve"><value>部门</value></data>
+  <data name="Deploy" xml:space="preserve"><value>部署</value></data>
+  <data name="Develop" xml:space="preserve"><value>开发</value></data>
+  <data name="Dot Badge" xml:space="preserve"><value>圆点徽章</value></data>
+  <data name="downloads" xml:space="preserve"><value>下载量</value></data>
+  <data name="Dialog" xml:space="preserve"><value>对话框</value></data>
+  <data name="Drawer" xml:space="preserve"><value>抽屉</value></data>
+  <data name="Dynamic items / Mode / Reverse" xml:space="preserve"><value>动态项目 / 模式 / 反向</value></data>
+  <data name="Edit" xml:space="preserve"><value>编辑</value></data>
+  <data name="End" xml:space="preserve"><value>末端</value></data>
+  <data name="Enter 1234 to succeed. An incorrect code is cleared after 1.5 seconds." xml:space="preserve"><value>输入 1234 验证成功，错误验证码将在 1.5 秒后清除。</value></data>
+  <data name="Enter password here..." xml:space="preserve"><value>请输入密码…</value></data>
+  <data name="Enter text here..." xml:space="preserve"><value>请输入文本…</value></data>
+  <data name="Error" xml:space="preserve"><value>错误</value></data>
+  <data name="Exit" xml:space="preserve"><value>退出</value></data>
+  <data name="Expander" xml:space="preserve"><value>展开面板</value></data>
+  <data name="Expander1" xml:space="preserve"><value>展开面板 1</value></data>
+  <data name="File" xml:space="preserve"><value>文件</value></data>
+  <data name="Fill in your personal information." xml:space="preserve"><value>填写个人信息。</value></data>
+  <data name="Filled Danger" xml:space="preserve"><value>危险填充</value></data>
+  <data name="Filled Success" xml:space="preserve"><value>成功填充</value></data>
+  <data name="Filled Warning" xml:space="preserve"><value>警告填充</value></data>
+  <data name="General" xml:space="preserve"><value>常规</value></data>
+  <data name="General settings content" xml:space="preserve"><value>常规设置内容</value></data>
+  <data name="GestureUnlock" xml:space="preserve"><value>手势解锁</value></data>
+  <data name="GitHub stars" xml:space="preserve"><value>GitHub 收藏数</value></data>
+  <data name="Grandchild {0}" xml:space="preserve"><value>孙节点 {0}</value></data>
+  <data name="GridSplitter" xml:space="preserve"><value>网格分隔器</value></data>
+  <data name="Group Title" xml:space="preserve"><value>分组标题</value></data>
+  <data name="GroupBox" xml:space="preserve"><value>分组框</value></data>
+  <data name="Header content" xml:space="preserve"><value>标题内容</value></data>
+  <data name="Help" xml:space="preserve"><value>帮助</value></data>
+  <data name="Horizontal" xml:space="preserve"><value>水平</value></data>
+  <data name="Horizontal / Alternate / Labels" xml:space="preserve"><value>水平 / 交替 / 标签</value></data>
+  <data name="Horizontal splitter - resize rows" xml:space="preserve"><value>水平分隔器 - 调整行高</value></data>
+  <data name="HyperlinkButton" xml:space="preserve"><value>超链接按钮</value></data>
+  <data name="Icons" xml:space="preserve"><value>图标</value></data>
+  <data name="ID" xml:space="preserve"><value>编号</value></data>
+  <data name="Info" xml:space="preserve"><value>提示</value></data>
+  <data name="Inline" xml:space="preserve"><value>内嵌</value></data>
+  <data name="Inline label" xml:space="preserve"><value>内嵌标签</value></data>
+  <data name="Item Five" xml:space="preserve"><value>项目五</value></data>
+  <data name="Item Four" xml:space="preserve"><value>项目四</value></data>
+  <data name="Item One" xml:space="preserve"><value>项目一</value></data>
+  <data name="Item Six" xml:space="preserve"><value>项目六</value></data>
+  <data name="Item Three" xml:space="preserve"><value>项目三</value></data>
+  <data name="Item Two" xml:space="preserve"><value>项目二</value></data>
+  <data name="Label &amp; Separator" xml:space="preserve"><value>标签与分隔线</value></data>
+  <data name="label colors" xml:space="preserve"><value>标签颜色</value></data>
+  <data name="Lable Loading" xml:space="preserve"><value>文本加载</value></data>
+  <data name="Lable Mask" xml:space="preserve"><value>文本遮罩</value></data>
+  <data name="Left" xml:space="preserve"><value>左侧</value></data>
+  <data name="Left drawer" xml:space="preserve"><value>左侧抽屉</value></data>
+  <data name="license" xml:space="preserve"><value>许可证</value></data>
+  <data name="Light | Dark" xml:space="preserve"><value>亮色 | 暗色</value></data>
+  <data name="ListBox" xml:space="preserve"><value>列表框</value></data>
+  <data name="Loading" xml:space="preserve"><value>加载</value></data>
+  <data name="Main Content" xml:space="preserve"><value>主内容</value></data>
+  <data name="Mask" xml:space="preserve"><value>遮罩</value></data>
+  <data name="Menu" xml:space="preserve"><value>菜单</value></data>
+  <data name="MessageBox" xml:space="preserve"><value>消息框</value></data>
+  <data name="Messages" xml:space="preserve"><value>消息</value></data>
+  <data name="Month" xml:space="preserve"><value>月</value></data>
+  <data name="Multi-column ItemTemplate" xml:space="preserve"><value>多列项目模板</value></data>
+  <data name="Multiline content keeps the nodes aligned." xml:space="preserve"><value>多行内容保持节点对齐。</value></data>
+  <data name="MultiSelectComboBox" xml:space="preserve"><value>多选下拉框</value></data>
+  <data name="Name" xml:space="preserve"><value>姓名</value></data>
+  <data name="Email" xml:space="preserve"><value>邮箱</value></data>
+  <data name="Invalid email address." xml:space="preserve"><value>邮箱格式错误</value></data>
+  <data name="Network problems being solved" xml:space="preserve"><value>正在解决网络问题</value></data>
+  <data name="New" xml:space="preserve"><value>新建</value></data>
+  <data name="Next" xml:space="preserve"><value>下一步</value></data>
+  <data name="Non-closable" xml:space="preserve"><value>不可关闭</value></data>
+  <data name="Normal" xml:space="preserve"><value>普通</value></data>
+  <data name="Notifications" xml:space="preserve"><value>通知</value></data>
+  <data name="NuGet downloads" xml:space="preserve"><value>NuGet 下载量</value></data>
+  <data name="NumericUpDown" xml:space="preserve"><value>数字输入框</value></data>
+  <data name="Only digits are accepted. Use Ctrl+V to paste a code, arrow keys to navigate, and Backspace to delete." xml:space="preserve"><value>仅接受数字。使用 Ctrl+V 粘贴验证码、方向键移动、退格键删除。</value></data>
+  <data name="Open" xml:space="preserve"><value>打开</value></data>
+  <data name="Open bottom drawer" xml:space="preserve"><value>打开底部抽屉</value></data>
+  <data name="Open left drawer" xml:space="preserve"><value>打开左侧抽屉</value></data>
+  <data name="Open right drawer" xml:space="preserve"><value>打开右侧抽屉</value></data>
+  <data name="Open top drawer" xml:space="preserve"><value>打开顶部抽屉</value></data>
+  <data name="Option {0}" xml:space="preserve"><value>选项 {0}</value></data>
+  <data name="OtpBox" xml:space="preserve"><value>验证码输入框</value></data>
+  <data name="Overlay" xml:space="preserve"><value>覆盖</value></data>
+  <data name="Overview" xml:space="preserve"><value>概览</value></data>
+  <data name="Pagination" xml:space="preserve"><value>分页</value></data>
+  <data name="Pane" xml:space="preserve"><value>侧栏</value></data>
+  <data name="Paste" xml:space="preserve"><value>粘贴</value></data>
+  <data name="Previous" xml:space="preserve"><value>上一步</value></data>
+  <data name="Primary" xml:space="preserve"><value>主要</value></data>
+  <data name="Primary Label" xml:space="preserve"><value>主要标签</value></data>
+  <data name="Primary variants" xml:space="preserve"><value>主要样式</value></data>
+  <data name="Profile" xml:space="preserve"><value>个人资料</value></data>
+  <data name="Progress" xml:space="preserve"><value>进度条</value></data>
+  <data name="Question" xml:space="preserve"><value>询问</value></data>
+  <data name="RadioButton" xml:space="preserve"><value>单选按钮</value></data>
+  <data name="README Badge（徽章）" xml:space="preserve"><value>README 徽章</value></data>
+  <data name="Regular label" xml:space="preserve"><value>常规标签</value></data>
+  <data name="Remove last" xml:space="preserve"><value>移除最后一项</value></data>
+  <data name="RepeatButton" xml:space="preserve"><value>重复按钮</value></data>
+  <data name="Reverse" xml:space="preserve"><value>反向</value></data>
+  <data name="Review and confirm your details." xml:space="preserve"><value>检查并确认信息。</value></data>
+  <data name="Right" xml:space="preserve"><value>右侧</value></data>
+  <data name="Right drawer" xml:space="preserve"><value>右侧抽屉</value></data>
+  <data name="Right-click any control to see its ContextMenu" xml:space="preserve"><value>右键点击任意控件查看上下文菜单</value></data>
+  <data name="Right-click me for ContextMenu" xml:space="preserve"><value>右键点击此处查看上下文菜单</value></data>
+  <data name="Role" xml:space="preserve"><value>角色</value></data>
+  <data name="Root" xml:space="preserve"><value>根节点</value></data>
+  <data name="Round" xml:space="preserve"><value>圆角</value></data>
+  <data name="Save" xml:space="preserve"><value>保存</value></data>
+  <data name="Search..." xml:space="preserve"><value>搜索…</value></data>
+  <data name="Segmented" xml:space="preserve"><value>分段选择器</value></data>
+  <data name="Select All" xml:space="preserve"><value>全选</value></data>
+  <data name="Select team members" xml:space="preserve"><value>选择团队成员</value></data>
+  <data name="Select users" xml:space="preserve"><value>选择用户</value></data>
+  <data name="Settings" xml:space="preserve"><value>设置</value></data>
+  <data name="Simple" xml:space="preserve"><value>简洁</value></data>
+  <data name="Slide {0}" xml:space="preserve"><value>幻灯片 {0}</value></data>
+  <data name="Slider" xml:space="preserve"><value>滑块</value></data>
+  <data name="Solve initial network problems" xml:space="preserve"><value>解决初始网络问题</value></data>
+  <data name="SplitButton" xml:space="preserve"><value>分割按钮</value></data>
+  <data name="SplitView" xml:space="preserve"><value>分栏视图</value></data>
+  <data name="stars" xml:space="preserve"><value>收藏数</value></data>
+  <data name="Start" xml:space="preserve"><value>起始</value></data>
+  <data name="Step" xml:space="preserve"><value>步骤条</value></data>
+  <data name="Step {0}" xml:space="preserve"><value>步骤 {0}</value></data>
+  <data name="Success" xml:space="preserve"><value>成功</value></data>
+  <data name="SVG 与图片（内容直接传入控件，无需专用图片属性）" xml:space="preserve"><value>SVG 与图片（内容直接传入控件，无需专用图片属性）</value></data>
+  <data name="SwitchButton" xml:space="preserve"><value>开关按钮</value></data>
+  <data name="TabControl" xml:space="preserve"><value>选项卡</value></data>
+  <data name="Tag mode" xml:space="preserve"><value>标签模式</value></data>
+  <data name="Tags" xml:space="preserve"><value>标签</value></data>
+  <data name="Technical testing" xml:space="preserve"><value>技术测试</value></data>
+  <data name="Test" xml:space="preserve"><value>测试</value></data>
+  <data name="TextBox &amp; PasswordBox" xml:space="preserve"><value>文本框与密码框</value></data>
+  <data name="This is the content of the GroupBox." xml:space="preserve"><value>这是分组框的内容。</value></data>
+  <data name="Timeline" xml:space="preserve"><value>时间轴</value></data>
+  <data name="Toast" xml:space="preserve"><value>轻提示</value></data>
+  <data name="Toggle Off" xml:space="preserve"><value>关闭</value></data>
+  <data name="Toggle On" xml:space="preserve"><value>开启</value></data>
+  <data name="Toggle Pane" xml:space="preserve"><value>切换侧栏</value></data>
+  <data name="ToggleButton" xml:space="preserve"><value>切换按钮</value></data>
+  <data name="Top" xml:space="preserve"><value>顶部</value></data>
+  <data name="Top drawer" xml:space="preserve"><value>顶部抽屉</value></data>
+  <data name="TreeView" xml:space="preserve"><value>树形视图</value></data>
+  <data name="version" xml:space="preserve"><value>版本</value></data>
+  <data name="Vertical" xml:space="preserve"><value>垂直</value></data>
+  <data name="Vertical / Start" xml:space="preserve"><value>垂直 / 起始</value></data>
+  <data name="Vertical splitter - resize columns" xml:space="preserve"><value>垂直分隔器 - 调整列宽</value></data>
+  <data name="Warning" xml:space="preserve"><value>警告</value></data>
+  <data name="Week" xml:space="preserve"><value>周</value></data>
+  <data name="Window 示例" xml:space="preserve"><value>Window 示例</value></data>
+  <data name="XAML content" xml:space="preserve"><value>XAML 内容</value></data>
+  <data name="YesNoCancel" xml:space="preserve"><value>是 / 否 / 取消</value></data>
+  <data name="4-digit verification" xml:space="preserve"><value>4 位验证码</value></data>
+  <data name="6-digit code with custom sizing" xml:space="preserve"><value>自定义尺寸的 6 位验证码</value></data>
+  <data name="安装 NuGet 包后，在 App.axaml 中引入 wd:Resources；从左侧菜单浏览控件和示例源码。" xml:space="preserve"><value>安装 NuGet 包后，在 App.axaml 中引入 wd:Resources；从左侧菜单浏览控件和示例源码。</value></data>
+  <data name="标题栏操作" xml:space="preserve"><value>标题栏操作</value></data>
+  <data name="测试四个方向的抽屉；点击遮罩区域关闭。" xml:space="preserve"><value>测试四个方向的抽屉；点击遮罩区域关闭。</value></data>
+  <data name="抽屉从底部滑出，点击遮罩区关闭。" xml:space="preserve"><value>抽屉从底部滑出，点击遮罩区关闭。</value></data>
+  <data name="抽屉从顶部滑出，点击遮罩区关闭。" xml:space="preserve"><value>抽屉从顶部滑出，点击遮罩区关闭。</value></data>
+  <data name="抽屉从右侧滑出，点击遮罩区关闭。" xml:space="preserve"><value>抽屉从右侧滑出，点击遮罩区关闭。</value></data>
+  <data name="抽屉从左侧滑出，点击遮罩区关闭。" xml:space="preserve"><value>抽屉从左侧滑出，点击遮罩区关闭。</value></data>
+  <data name="窗口内容随应用主题变化，可在主窗口切换明暗主题。" xml:space="preserve"><value>窗口内容随应用主题变化，可在主窗口切换明暗主题。</value></data>
+  <data name="代码仓库" xml:space="preserve"><value>代码仓库</value></data>
+  <data name="点击标签，在浏览器中打开项目。" xml:space="preserve"><value>点击标签，在浏览器中打开项目。</value></data>
+  <data name="点击色块弹出调色板，在底部下拉框选择 RGB / HSL / HEX 输入格式。" xml:space="preserve"><value>点击色块弹出调色板，在底部下拉框选择 RGB / HSL / HEX 输入格式。</value></data>
+  <data name="丰富的控件主题与实用组件，让桌面应用开发更简单。" xml:space="preserve"><value>丰富的控件主题与实用组件，让桌面应用开发更简单。</value></data>
+  <data name="个性化" xml:space="preserve"><value>个性化</value></data>
+  <data name="关闭窗口" xml:space="preserve"><value>关闭窗口</value></data>
+  <data name="关注公众号" xml:space="preserve"><value>关注公众号</value></data>
+  <data name="欢迎体验 WPFDevelopers 的 WPF 版本，为 Windows 桌面应用提供丰富的控件与实用示例。" xml:space="preserve"><value>欢迎体验 WPFDevelopers 的 WPF 版本，为 Windows 桌面应用提供丰富的控件与实用示例。</value></data>
+  <data name="绘制图案0→ 4 → 2 → 6 解锁。" xml:space="preserve"><value>绘制图案 0 → 4 → 2 → 6 解锁。</value></data>
+  <data name="加载中" xml:space="preserve"><value>加载中</value></data>
+  <data name="开源、跨平台的 Avalonia UI 组件库" xml:space="preserve"><value>开源、跨平台的 Avalonia UI 组件库</value></data>
+  <data name="快速开始" xml:space="preserve"><value>快速开始</value></data>
+  <data name="明暗主题（与应用实际主题同步，选中表示深色）" xml:space="preserve"><value>明暗主题（与应用实际主题同步，选中表示深色）</value></data>
+  <data name="内嵌调色板（与上方触发器同步）" xml:space="preserve"><value>内嵌调色板（与上方触发器同步）</value></data>
+  <data name="取消" xml:space="preserve"><value>取消</value></data>
+  <data name="确定" xml:space="preserve"><value>确定</value></data>
+  <data name="收藏" xml:space="preserve"><value>收藏</value></data>
+  <data name="刷新统计" xml:space="preserve"><value>刷新统计</value></data>
+  <data name="图标与组合内容" xml:space="preserve"><value>图标与组合内容</value></data>
+  <data name="微信扫码关注" xml:space="preserve"><value>微信扫码关注</value></data>
+  <data name="微信扫一扫，关注 WPFDevelopers，获取项目动态与开发分享。" xml:space="preserve"><value>微信扫一扫，关注 WPFDevelopers，获取项目动态与开发分享。</value></data>
+  <data name="项目概览" xml:space="preserve"><value>项目概览</value></data>
+  <data name="也在使用 WPF？" xml:space="preserve"><value>也在使用 WPF？</value></data>
+  <data name="已收藏" xml:space="preserve"><value>已收藏</value></data>
+  <data name="这是独立的 WD Window。" xml:space="preserve"><value>这是独立的 WD Window。</value></data>
+  <data name="主题色" xml:space="preserve"><value>主题色</value></data>
+  <data name="自定义标题栏 · 拖动此处移动窗口" xml:space="preserve"><value>自定义标题栏 · 拖动此处移动窗口</value></data>
+  <data name="This is an information message." xml:space="preserve"><value>这是一条提示消息。</value></data>
+  <data name="Information" xml:space="preserve"><value>提示</value></data>
+  <data name="This is a warning message." xml:space="preserve"><value>这是一条警告消息。</value></data>
+  <data name="An error has occurred." xml:space="preserve"><value>发生了错误。</value></data>
+  <data name="Are you sure?" xml:space="preserve"><value>确定要继续吗？</value></data>
+  <data name="Do you want to save changes?" xml:space="preserve"><value>是否保存更改？</value></data>
+  <data name="Confirm" xml:space="preserve"><value>确认</value></data>
+  <data name="Result: {0}" xml:space="preserve"><value>结果：{0}</value></data>
+  <data name="Yes" xml:space="preserve"><value>是</value></data>
+  <data name="No" xml:space="preserve"><value>否</value></data>
+  <data name="Cancel" xml:space="preserve"><value>取消</value></data>
+  <data name="This is an info toast message." xml:space="preserve"><value>这是一条轻提示消息。</value></data>
+  <data name="Operation completed successfully!" xml:space="preserve"><value>操作已成功完成！</value></data>
+  <data name="Warning: please check your input." xml:space="preserve"><value>警告：请检查输入内容。</value></data>
+  <data name="An error occurred. Please try again." xml:space="preserve"><value>发生错误，请重试。</value></data>
+  <data name="Pattern accepted." xml:space="preserve"><value>图案验证成功。</value></data>
+  <data name="Pattern rejected. Try again." xml:space="preserve"><value>图案错误，请重试。</value></data>
+  <data name="Command: clicked {0}" xml:space="preserve"><value>命令：点击了{0}</value></data>
+  <data name="Event: clicked slide {0}" xml:space="preserve"><value>事件：点击了幻灯片 {0}</value></data>
+  <data name="Code accepted." xml:space="preserve"><value>验证码正确。</value></data>
+  <data name="Code rejected. Try 1234 after the fields reset." xml:space="preserve"><value>验证码错误，输入框重置后请尝试 1234。</value></data>
+  <data name="Completed code: {0}" xml:space="preserve"><value>已输入验证码：{0}</value></data>
+  <data name="Save as PDF" xml:space="preserve"><value>另存为 PDF</value></data>
+  <data name="Save as Word" xml:space="preserve"><value>另存为 Word</value></data>
+  <data name="Save as Excel" xml:space="preserve"><value>另存为 Excel</value></data>
+  <data name="Save as Image" xml:space="preserve"><value>另存为图片</value></data>
+  <data name="Main button clicked: {0}" xml:space="preserve"><value>点击主按钮：{0}</value></data>
+  <data name="Selection changed: {0} -&gt; {1}" xml:space="preserve"><value>选项变更：{0} → {1}</value></data>
+  <data name="Process event {0}" xml:space="preserve"><value>处理事件 {0}</value></data>
+  <data name="Current page: {0}, page size: {1}" xml:space="preserve"><value>当前页：{0}，每页条数：{1}</value></data>
+  <data name="User {0}" xml:space="preserve"><value>用户 {0}</value></data>
+  <data name="Design" xml:space="preserve"><value>设计</value></data>
+  <data name="Engineering" xml:space="preserve"><value>工程</value></data>
+  <data name="Marketing" xml:space="preserve"><value>市场</value></data>
+  <data name="Support" xml:space="preserve"><value>支持</value></data>
+  <data name="Admin" xml:space="preserve"><value>管理员</value></data>
+  <data name="Editor" xml:space="preserve"><value>编辑者</value></data>
+  <data name="Reviewer" xml:space="preserve"><value>审核者</value></data>
+  <data name="Viewer" xml:space="preserve"><value>查看者</value></data>
+  <data name="默认主题色" xml:space="preserve"><value>默认主题色</value></data>
+  <data name="玫瑰红" xml:space="preserve"><value>玫瑰红</value></data>
+  <data name="薰衣草紫" xml:space="preserve"><value>薰衣草紫</value></data>
+  <data name="珊瑚橙" xml:space="preserve"><value>珊瑚橙</value></data>
+  <data name="草绿色" xml:space="preserve"><value>草绿色</value></data>
+  <data name="樱花粉" xml:space="preserve"><value>樱花粉</value></data>
+  <data name="深色主题" xml:space="preserve"><value>深色主题</value></data>
+  <data name="正在读取 GitHub Star 和 NuGet 累计下载量…" xml:space="preserve"><value>正在读取 GitHub Star 和 NuGet 累计下载量…</value></data>
+  <data name="更新于 {0} · 下载量为 NuGet 所有版本累计下载量" xml:space="preserve"><value>更新于 {0} · 下载量为 NuGet 所有版本累计下载量</value></data>
+  <data name="加载失败" xml:space="preserve"><value>加载失败</value></data>
+  <data name="{0} 统计加载失败：{1}。请点击“刷新统计”重试。" xml:space="preserve"><value>{0} 统计加载失败：{1}。请点击“刷新统计”重试。</value></data>
+  <data name="无法打开浏览器，请手动访问：{0}" xml:space="preserve"><value>无法打开浏览器，请手动访问：{0}</value></data>
+  <data name="Window · 模态窗口" xml:space="preserve"><value>Window · 模态窗口</value></data>
+  <data name="Window · {0}" xml:space="preserve"><value>Window · {0}</value></data>
+  <data name="点击确定或取消，将结果返回示例页面。" xml:space="preserve"><value>点击确定或取消，将结果返回示例页面。</value></data>
+  <data name="已点击 TitleBarLayout 中的按钮。" xml:space="preserve"><value>已点击 TitleBarLayout 中的按钮。</value></data>
+  <data name="Minimize" xml:space="preserve"><value>最小化</value></data>
+  <data name="Maximize or restore" xml:space="preserve"><value>最大化或还原</value></data>
+  <data name="SVG 内容切换" xml:space="preserve"><value>SVG 内容切换</value></data>
+  <data name="图片内容切换" xml:space="preserve"><value>图片内容切换</value></data>
+  <data name="WPFDevelopers Logo" xml:space="preserve"><value>WPFDevelopers 标志</value></data>
+  <data name="WPFDevelopers 微信公众号二维码" xml:space="preserve"><value>WPFDevelopers 微信公众号二维码</value></data>
+  <data name="打开 {0} 仓库" xml:space="preserve"><value>打开 {0} 仓库</value></data>
+  <data name="打开 WPF 版本 {0} 仓库" xml:space="preserve"><value>打开 WPF 版本 {0} 仓库</value></data>
+  <data name="打开 NuGet 包" xml:space="preserve"><value>打开 NuGet 包</value></data>
+  <data name="Inputs" xml:space="preserve"><value>输入框</value></data>
+  <data name="DateTime" xml:space="preserve"><value>日期时间</value></data>
+  <data name="LabelSeparator" xml:space="preserve"><value>标签与分隔线</value></data>
+  <data name="Window" xml:space="preserve"><value>窗口</value></data>
+  <data name="NuGet 未返回 WPFDevelopers.Avalonia 包统计" xml:space="preserve"><value>NuGet 未返回 WPFDevelopers.Avalonia 包统计</value></data>
+  <data name="统计响应缺少有效的 {0}" xml:space="preserve"><value>统计响应缺少有效的 {0}</value></data>
+</root>

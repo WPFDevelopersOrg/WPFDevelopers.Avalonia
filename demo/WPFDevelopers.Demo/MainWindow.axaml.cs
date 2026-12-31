@@ -53,6 +53,7 @@ namespace WPFDevelopers.Demo
             ["Progress"] = "Progress",
             ["Step"] = "Steps",
             ["Drawer"] = "Navigation",
+            ["Dialog"] = "Chat",
             ["Slider"] = "Slider",
             ["Expander"] = "Expander",
             ["ComboBox"] = "ComboBox",
@@ -129,6 +130,7 @@ namespace WPFDevelopers.Demo
             ["Progress"] = () => new ProgressDemo(),
             ["Step"] = () => new StepDemo(),
             ["Drawer"] = () => new DrawerDemo(),
+            ["Dialog"] = () => new DialogDemo(),
             ["Slider"] = () => new SliderDemo(),
             ["Expander"] = () => new ExpanderDemo(),
             ["ComboBox"] = () => new ComboBoxDemo(),
@@ -154,6 +156,8 @@ namespace WPFDevelopers.Demo
 
         };
 
+        private readonly NativeMenuItem? _trayShowItem;
+        private readonly NativeMenuItem? _trayExitItem;
         private string? _selectedDemoName;
         private bool _isExitConfirmationOpen;
         private bool _isExitConfirmed;
@@ -170,18 +174,19 @@ namespace WPFDevelopers.Demo
                 var trayIcons = TrayIcon.GetIcons(app);
                 if (trayIcons == null || trayIcons.Count == 0)
                 {
-                    var showItem = new NativeMenuItem("Show");
-                    var exitItem = new NativeMenuItem("Exit");
-                    showItem.Click += TrayShow_Click;
-                    exitItem.Click += TrayExit_Click;
+                    var language = DemoLanguageManager.Instance;
+                    _trayShowItem = new NativeMenuItem(language["TrayShow"]);
+                    _trayExitItem = new NativeMenuItem(language["TrayExit"]);
+                    _trayShowItem.Click += TrayShow_Click;
+                    _trayExitItem.Click += TrayExit_Click;
 
                     var tray = new TrayIcon
                     {
                         Icon = new WindowIcon(AssetLoader.Open(new Uri("avares://WPFDevelopers.Demo/Assets/WPFDevelopers.ico"))),
                         Menu = new NativeMenu
                         {
-                            showItem,
-                            exitItem
+                            _trayShowItem,
+                            _trayExitItem
                         }
                     };
                     TrayIcon.SetIcons(app, [tray]);
@@ -193,6 +198,12 @@ namespace WPFDevelopers.Demo
         {
             if (e.PropertyName == "Item[]")
             {
+                var language = DemoLanguageManager.Instance;
+                if (_trayShowItem != null)
+                    _trayShowItem.Header = language["TrayShow"];
+                if (_trayExitItem != null)
+                    _trayExitItem.Header = language["TrayExit"];
+
                 UpdateTitle();
                 UpdateDemoNavigation(selectFirst: false);
                 UpdateSourceTitle();

@@ -57,5 +57,6 @@
         Copy,
         Undo,
         Filter,
+        Code,
     }
 }

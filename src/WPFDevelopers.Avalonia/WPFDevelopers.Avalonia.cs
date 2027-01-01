@@ -14,9 +14,9 @@ namespace WPFDevelopers.Avalonia
             return builder;
         }
       
-        public static void SetTheme(this Application app, ThemeType themeType)
+        public static void SetTheme(this Application app, ThemeMode theme)
         {
-            ThemeManager.Instance.Theme = themeType;
+            ThemeManager.Instance.Theme = theme;
         }
 
         public static void SetPrimaryColor(this Application app, Color color)

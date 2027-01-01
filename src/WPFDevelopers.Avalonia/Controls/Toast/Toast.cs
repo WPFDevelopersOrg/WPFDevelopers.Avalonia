@@ -23,7 +23,8 @@ namespace WPFDevelopers.Avalonia.Controls
                     return null;
                 }
 
-                layer = new ToastLayer();
+                // Toasts must stay above modal overlays, even when the layer was created first.
+                layer = new ToastLayer { ZIndex = 1 };
                 overlay.Children.Add(layer);
                 _windowLayers[window] = layer;
                 System.Diagnostics.Debug.WriteLine($"Toast: New ToastLayer created, added to overlay. Overlay children count = {overlay.Children.Count}");
